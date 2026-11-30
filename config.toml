@@ -1,4 +1,4 @@
-baseURL = "https://workshop-sample.awsfcaj.com/"
+baseURL = "https://quynhuong-iris.github.io/aws-serverless-cspm/"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
