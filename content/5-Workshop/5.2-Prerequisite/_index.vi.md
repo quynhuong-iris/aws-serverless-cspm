@@ -126,15 +126,15 @@ Thực hiện khởi tạo lần lượt 3 thành phần nền tảng sau:
    + Truy cập dịch vụ **Amazon S3**, chọn **Tạo kho lưu trữ (Create bucket)** với tên `cspm-config-history-<account-id>-us-east-1`.
    + Giữ nguyên tùy chọn **Chặn toàn bộ truy cập công khai** và cấu hình quy tắc vòng đời tự động xóa các bản ghi cấu hình cũ sau 30 ngày.
 
-![Tạo kho lưu trữ S3 trên giao diện quản trị](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.2-Prerequisite/S3.png)
+![Tạo kho lưu trữ S3 trên giao diện quản trị](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.2-Prerequisite/S3.png)
 
 2. **Tạo chủ đề thông báo và xác nhận hộp thư nhận cảnh báo (Amazon SNS):**
    + Truy cập dịch vụ **Amazon SNS**, tạo một chủ đề loại **Tiêu chuẩn (Standard)** đặt tên là `cspm-security-alerts`.
    + Tạo gói đăng ký mới với giao thức **Email**, nhập địa chỉ Gmail của quản trị viên bảo mật, sau đó mở hộp thư Gmail và nhấn xác nhận đăng ký trong thư gửi từ AWS.
 
-![Tạo chủ đề SNS và xác nhận Gmail](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.2-Prerequisite/SNStopic.png)
+![Tạo chủ đề SNS và xác nhận Gmail](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.2-Prerequisite/SNStopic.png)
 
 3. **Tạo các vai trò phân quyền thực thi (AWS IAM):**
    + Khởi tạo thủ công 3 vai trò định danh riêng biệt theo nguyên tắc đặc quyền tối thiểu gồm: vai trò cho bộ ghi nhận cấu hình (`CSPM-AWSConfig-Role`), vai trò cho hàm đánh giá quy tắc (`CSPM-RuleEvaluator-Role`) và vai trò cho hàm định dạng cảnh báo (`CSPM-AlertFormatter-Role`).
 
-![Khởi tạo các vai trò phân quyền IAM](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.2-Prerequisite/IAMroles.png)
+![Khởi tạo các vai trò phân quyền IAM](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.2-Prerequisite/IAMroles.png)

@@ -19,7 +19,7 @@ Hàm **`cspm-config-rule-evaluator`** đóng vai trò tiếp nhận dữ liệu 
    + **Vai trò phân quyền (Execution role):** Chọn **Use an existing role** và gắn vai trò **`cspm-config-rule-lambda-role`** đã tạo ở bước chuẩn bị.
    + Nhấn **Tạo hàm (Create function)**, dán mã nguồn kiểm tra tuân thủ vào trình soạn thảo và nhấn **Triển khai (Deploy)**.
 
-![Triển khai hàm Lambda cspm-config-rule-evaluator](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.4-Lambda-and-Alerting/lambda1.png)
+![Triển khai hàm Lambda cspm-config-rule-evaluator](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.4-Lambda-and-Alerting/lambda1.png)
 
 2. **Tạo 4 Quy tắc tùy chỉnh (Custom Config Rules) liên kết với hàm Lambda:**
    + Mở giao diện quản trị **AWS Config** → chọn **Quy tắc (Rules)** → nhấn **Thêm quy tắc (Add rule)**.
@@ -32,7 +32,7 @@ Hàm **`cspm-config-rule-evaluator`** đóng vai trò tiếp nhận dữ liệu 
 | 3 | `check-s3-public` | `AWS::S3::Bucket` | Kiểm tra kho lưu trữ S3 đã bật đầy đủ cấu hình chặn truy cập công khai |
 | 4 | `check-sg-ports` | `AWS::EC2::SecurityGroup` | Kiểm tra nhóm bảo mật không mở các cổng quản trị nhạy cảm (như cổng 22) ra `0.0.0.0/0` |
 
-![Danh sách 4 quy tắc tùy chỉnh trong AWS Config](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.4-Lambda-and-Alerting/lambda2.png)
+![Danh sách 4 quy tắc tùy chỉnh trong AWS Config](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.4-Lambda-and-Alerting/lambda2.png)
 
 ---
 
@@ -47,7 +47,7 @@ Khi một quy tắc (trong tổng số 9 quy tắc gồm 5 quy tắc quản lý 
    + **Vai trò phân quyền (Execution role):** Chọn **Use an existing role** và gắn vai trò **`cspm-alert-formatter-role-wq23y298`**.
    + Cấu hình biến môi trường trỏ tới ARN của chủ đề thông báo **`cspm-security-alerts`**, cập nhật mã nguồn định dạng nội dung cảnh báo và nhấn **Triển khai (Deploy)**.
 
-![Triển khai hàm Lambda cspm-alert-formatter](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.4-Lambda-and-Alerting/lambda3.png)
+![Triển khai hàm Lambda cspm-alert-formatter](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.4-Lambda-and-Alerting/lambda3.png)
 
 2. **Tạo quy tắc định tuyến sự kiện `cspm-config-noncompliant-alert` trên Amazon EventBridge:**
    + Mở giao diện quản trị **Amazon EventBridge** tại vùng **`us-east-1`**, chọn **Quy tắc (Rules)** → nhấn **Tạo quy tắc (Create rule)**.

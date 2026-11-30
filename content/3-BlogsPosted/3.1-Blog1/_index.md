@@ -25,7 +25,7 @@ This solution is particularly useful when engineering teams require frequent acc
 
 ### Architecture & Screenshots
 
-![Architecture diagram for accessing Private EC2 via AWS SSM Session Manager](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/Blog_1.png)
+![Architecture diagram for accessing Private EC2 via AWS SSM Session Manager](https://quynhuong-iris.github.io/aws-serverless-cspm/images/Blog_1.png)
 
 
 ---

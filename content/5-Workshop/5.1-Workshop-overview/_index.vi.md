@@ -18,4 +18,4 @@ Trong bài thực hành này, bạn sẽ xây dựng một kiến trúc không m
 + **Lớp ghi nhận và đánh giá tuân thủ** sử dụng bộ ghi nhận cấu hình của AWS để theo dõi có chọn lọc các tài nguyên trọng yếu, lưu trữ lịch sử cấu hình vào kho lưu trữ đối tượng và kích hoạt hàm đánh giá quy tắc tùy chỉnh (kiểm tra thẻ bắt buộc trên máy chủ ảo, cổng mở công khai trên nhóm bảo mật, quyền truy cập công khai trên kho lưu trữ và cơ sở dữ liệu, kèm cơ chế miễn trừ theo thẻ `Exempt=true`).
 + **Lớp định tuyến và cảnh báo thời gian thực** sử dụng bộ định tuyến sự kiện để lọc duy nhất các trạng thái vi phạm tuân thủ, chuyển tiếp dữ liệu sang hàm biên soạn thông báo dễ đọc và gửi thư cảnh báo qua dịch vụ thông báo của AWS tới hộp thư quản trị viên. Toàn bộ quá trình được giám sát nhật ký thực thi, phân quyền theo nguyên tắc đặc quyền tối thiểu và theo dõi ngưỡng chi tiêu tự động.
 
-![Tổng quan kiến trúc hệ thống](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.1-Workshop-overview/cspm-architecture.jpg)
+![Tổng quan kiến trúc hệ thống](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.1-Workshop-overview/cspm-architecture.jpg)

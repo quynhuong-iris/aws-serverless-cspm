@@ -1,5 +1,5 @@
 ---
-title: "Blog 3"
+title: "Tối ưu chi phí AWS: Tự động hóa vòng đời EBS Snapshot với AWS DLM"
 date: 2026-11-30
 weight: 3
 chapter: false
@@ -20,4 +20,4 @@ Các điểm chính cần nắm:
 Chỉ với khoảng 15–30 phút cấu hình một lần, hệ thống sẽ vận hành nhất quán theo nguyên tắc **Backup tự động – Xóa tự động**, giúp kiểm soát chặt chẽ chi phí lưu trữ trên AWS.
 
 - **Bài viết gốc:** [AWS Study Group - Tối ưu chi phí AWS: Đừng để EBS Snapshot "đốt tiền" âm thầm](https://www.facebook.com/photo/?fbid=2585541341942536&set=gm.2354693815295577&idorvanity=660548818043427)
-- **Hình ảnh minh họa:** ![EBS Snapshot DLM](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/Blog_3.png)
+- **Hình ảnh minh họa:** ![EBS Snapshot DLM](https://quynhuong-iris.github.io/aws-serverless-cspm/images/Blog_3.png)

@@ -25,12 +25,12 @@ Giải pháp này đặc biệt hữu ích khi đội ngũ kỹ thuật cần tr
 
 ### Hình ảnh minh họa
 
-![Sơ đồ kiến trúc truy cập EC2 Private qua AWS SSM Session Manager](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/Blog_1.png)
+![Sơ đồ kiến trúc truy cập EC2 Private qua AWS SSM Session Manager](https://quynhuong-iris.github.io/aws-serverless-cspm/images/Blog_1.png)
 
 ---
 
 ### Link bài đăng
-- **Link bài đăng (https://www.facebook.com/photo?fbid=2585332211963449&set=gm.2354467278651564&idorvanity=660548818043427)
+- **Link bài đăng:** [Xem bài viết gốc trên Facebook](https://www.facebook.com/photo?fbid=2585332211963449&set=gm.2354467278651564&idorvanity=660548818043427)
 
 ---
 

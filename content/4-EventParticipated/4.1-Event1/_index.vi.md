@@ -19,7 +19,6 @@ pre: " <b> 4.1. </b> "
 
 - **Đội ngũ Solutions Architects và kỹ sư công nghệ từ Amazon Web Services (AWS):** Trình bày tại phiên toàn thể (Keynote) và các phiên chuyên đề kỹ thuật (Sessions).
 - **Đại diện cộng đồng AWS tại TP.HCM:** Điều phối chương trình và dẫn dắt thảo luận trực tiếp tại điểm cầu Watch Party.
-*(Ghi chú: Bạn có thể bổ sung thêm tên cụ thể của 1–2 diễn giả ấn tượng nhất nếu có ghi chép lại trong buổi tham dự).*
 
 ### Nội Dung Nổi Bật
 
@@ -101,11 +100,11 @@ Tham dự **“AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party”** từ lúc
 
 #### Một số hình ảnh khi tham gia sự kiện
 
-![Vé tham dự AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event1_5.jpg)
+![Vé tham dự AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](https://quynhuong-iris.github.io/aws-serverless-cspm/images/event1_5.jpg)
 
-![Check-in tại AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/even1_3.jpg)
+![Check-in tại AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](https://quynhuong-iris.github.io/aws-serverless-cspm/images/even1_3.jpg)
 
-![Tại điểm cầu TP.HCM](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event1_4.jpg)
+![Tại điểm cầu TP.HCM](https://quynhuong-iris.github.io/aws-serverless-cspm/images/event1_4.jpg)
 
 
 > Tổng thể, sự kiện không chỉ mang lại những cập nhật mới về xu hướng Cloud và Agentic AI mà còn giúp mình thay đổi tư duy học tập, nhận ra vai trò thiết yếu của bảo mật đám mây và tiếp thêm sự tự tin cho hành trình theo đuổi ngành An toàn thông tin.

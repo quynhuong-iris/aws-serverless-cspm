@@ -19,7 +19,6 @@ pre: " <b> 4.1. </b> "
 
 - **AWS Solutions Architects and Technical Engineers:** Delivered the Keynote and deep-dive technical sessions from the main stage.
 - **AWS Community Representatives in HCMC:** Facilitated the local Watch Party venue and led interactive group discussions.
-*(Note: You may add the names of 1–2 specific speakers who stood out most to you during the sessions).*
 
 ### Key Highlights
 
@@ -101,10 +100,10 @@ Attending **“AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party”** from morn
 
 #### Event Photos
 
-![Event ticket for AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event1_5.jpg)
+![Event ticket for AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](https://quynhuong-iris.github.io/aws-serverless-cspm/images/event1_5.jpg)
 
-![Check-in at AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/even1_3.jpg)
+![Check-in at AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](https://quynhuong-iris.github.io/aws-serverless-cspm/images/even1_3.jpg)
 
-![At the HCMC Watch Party venue](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event1_4.jpg)
+![At the HCMC Watch Party venue](https://quynhuong-iris.github.io/aws-serverless-cspm/images/event1_4.jpg)
 
 > Overall, the event not only kept me up to date on Cloud and Agentic AI trends, but also reshaped how I approach learning, highlighted the vital role of cloud security, and gave me greater confidence in pursuing a career in Information Security.

@@ -16,7 +16,7 @@ In this step, you will configure the **AWS Config** recorder in the **N. Virgini
 
 1. Open the **AWS Config** console in **`us-east-1`** and choose **Settings** in the left navigation pane (or click **Get started** if enabling for the first time):
 
-![AWS Config settings console](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.3-Config-and-Managed-Rules/aws_config_settings_edit.png.png)
+![AWS Config settings console](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.3-Config-and-Managed-Rules/aws_config_settings_edit.png.png)
 
 2. On the recorder and delivery channel configuration screen, set the following options:
 + **Recording strategy:** Choose **Record specific resource types** and select the four monitored resource types:
@@ -52,4 +52,4 @@ Once the recorder is active, add five AWS Managed Rules to enforce baseline secu
 
 3. Return to the **Rules** dashboard and verify that all five AWS Managed Rules are active:
 
-![Five AWS Managed Rules active](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.3-Config-and-Managed-Rules/aws_config_rules.png)
+![Five AWS Managed Rules active](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.3-Config-and-Managed-Rules/aws_config_rules.png)

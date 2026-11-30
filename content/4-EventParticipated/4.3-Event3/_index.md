@@ -19,7 +19,6 @@ pre: " <b> 4.3. </b> "
 
 - **Cloud Engineers, Solutions Architects, and Mentors from the AWS / First Cloud AI Journey Community:** Shared practical AWS infrastructure insights and answered technical questions.
 - **University Event Organizers for FPT Students:** Coordinated the session at Floor 26, Bitexco Financial Tower.
-*(Note: You may add the specific names of the main speakers if you noted them down during the session).*
 
 ### Key Highlights
 
@@ -87,8 +86,8 @@ Attending **“Cloud Mastery”** on Saturday, **November 14, 2026**, at **Floor
 
 #### Event Photos
 
-![Check-in at Cloud Mastery](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event3_1.jpg)
+![Check-in at Cloud Mastery](https://quynhuong-iris.github.io/aws-serverless-cspm/images/event3_1.jpg)
 
-![AWS infrastructure knowledge-sharing session at Cloud Mastery](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event3_2.jpg)
+![AWS infrastructure knowledge-sharing session at Cloud Mastery](https://quynhuong-iris.github.io/aws-serverless-cspm/images/event3_2.jpg)
 
 > Overall, **“Cloud Mastery”** gave me a clearer, more practical grasp of AWS infrastructure architecture while strengthening the foundational mindset I need to grow in cloud security.

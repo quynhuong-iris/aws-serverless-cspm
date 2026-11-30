@@ -19,7 +19,6 @@ pre: " <b> 4.3. </b> "
 
 - **Đội ngũ kỹ sư, kiến trúc sư giải pháp và các anh chị mentor từ cộng đồng AWS / First Cloud AI Journey:** Chia sẻ kiến thức chuyên sâu về hạ tầng AWS và giải đáp thắc mắc kỹ thuật.
 - **Đại diện ban tổ chức chương trình dành cho sinh viên FPT:** Điều phối hoạt động tại Tầng 26, Tòa nhà Bitexco.
-*(Ghi chú: Bạn có thể bổ sung thêm họ tên cụ thể của diễn giả trình bày chính trong buổi nếu có ghi chú lại).*
 
 ### Nội Dung Nổi Bật
 
@@ -87,8 +86,8 @@ Tham gia buổi **“Cloud Mastery”** vào thứ Bảy ngày **14/11/2026** t�
 
 #### Một số hình ảnh khi tham gia sự kiện
 
-![Check-in tại sự kiện Cloud Mastery](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event3_1.jpg)
+![Check-in tại sự kiện Cloud Mastery](https://quynhuong-iris.github.io/aws-serverless-cspm/images/event3_1.jpg)
 
-![Không khí chia sẻ kiến thức hạ tầng AWS tại Cloud Mastery](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event3_2.jpg)
+![Không khí chia sẻ kiến thức hạ tầng AWS tại Cloud Mastery](https://quynhuong-iris.github.io/aws-serverless-cspm/images/event3_2.jpg)
 
 > Tổng thể, buổi **“Cloud Mastery”** đã mang lại cho mình cái nhìn hệ thống và thực tế hơn về kiến trúc hạ tầng AWS, đồng thời củng cố thêm nền tảng tư duy để mình tự tin phát triển chuyên sâu theo hướng bảo mật đám mây.

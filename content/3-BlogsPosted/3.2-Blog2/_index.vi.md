@@ -23,7 +23,7 @@ Việc vô tình mở cổng SSH (`22`) ra `0.0.0.0/0` để debug hoặc tắt 
 
 ### Hình ảnh minh họa
 
-![Luồng hoạt động hệ thống CSPM Serverless cảnh báo về Slack](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/Blog_2.png)
+![Luồng hoạt động hệ thống CSPM Serverless cảnh báo về Slack](https://quynhuong-iris.github.io/aws-serverless-cspm/images/Blog_2.png)
 
 ---
 

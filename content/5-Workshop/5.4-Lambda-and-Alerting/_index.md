@@ -19,7 +19,7 @@ The **`cspm-config-rule-evaluator`** function receives resource configuration da
    + **Execution role:** Choose **Use an existing role** and attach the **`cspm-config-rule-lambda-role`** role created in the prerequisite step.
    + Click **Create function**, paste the compliance evaluation source code into the editor, and click **Deploy**.
 
-![Deploy cspm-config-rule-evaluator Lambda function](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.4-Lambda-and-Alerting/lambda1.png)
+![Deploy cspm-config-rule-evaluator Lambda function](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.4-Lambda-and-Alerting/lambda1.png)
 
 2. **Create 4 Custom Config Rules linked to the Lambda function:**
    + Open the **AWS Config** console → choose **Rules** → click **Add rule**.
@@ -32,7 +32,7 @@ The **`cspm-config-rule-evaluator`** function receives resource configuration da
 | 3 | `check-s3-public` | `AWS::S3::Bucket` | Checks whether S3 buckets have all Block Public Access settings enabled |
 | 4 | `check-sg-ports` | `AWS::EC2::SecurityGroup` | Checks whether Security Groups do not expose sensitive administrative ports (such as port 22) to `0.0.0.0/0` |
 
-![List of 4 custom rules in AWS Config](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.4-Lambda-and-Alerting/lambda2.png)
+![List of 4 custom rules in AWS Config](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.4-Lambda-and-Alerting/lambda2.png)
 
 ---
 
@@ -47,7 +47,7 @@ Whenever any rule (out of the 9 total rules, comprising 5 AWS Managed Rules and 
    + **Execution role:** Choose **Use an existing role** and attach the **`cspm-alert-formatter-role-wq23y298`** role.
    + Configure the environment variable pointing to the ARN of the **`cspm-security-alerts`** SNS topic, update the alert formatting source code, and click **Deploy**.
 
-![Deploy cspm-alert-formatter Lambda function](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.4-Lambda-and-Alerting/lambda3.png)
+![Deploy cspm-alert-formatter Lambda function](https://quynhuong-iris.github.io/aws-serverless-cspm/images/5-Workshop/5.4-Lambda-and-Alerting/lambda3.png)
 
 2. **Create the `cspm-config-noncompliant-alert` event routing rule in Amazon EventBridge:**
    + Open the **Amazon EventBridge** console in the **`us-east-1`** region, choose **Rules** → click **Create rule**.
