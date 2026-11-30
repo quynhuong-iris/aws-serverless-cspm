@@ -101,10 +101,10 @@ Attending **“AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party”** from morn
 
 #### Event Photos
 
-![Event ticket for AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](event1_5.png)
+![Event ticket for AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event1_5.jpg)
 
-![Check-in at AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](even1_3.jpg)
+![Check-in at AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/even1_3.jpg)
 
-![At the HCMC Watch Party venue](event1_4.jpg)
+![At the HCMC Watch Party venue](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event1_4.jpg)
 
 > Overall, the event not only kept me up to date on Cloud and Agentic AI trends, but also reshaped how I approach learning, highlighted the vital role of cloud security, and gave me greater confidence in pursuing a career in Information Security.
