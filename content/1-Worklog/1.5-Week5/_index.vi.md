@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 5"
-date: 2024-01-01
-weight: 1
+date: 2026-10-12
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 5:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Làm chủ hệ sinh thái giám sát, ghi nhật ký kiểm toán và đánh giá tuân thủ cấu hình trên AWS (AWS Config, CloudTrail, CloudWatch).
+- Triển khai thành công AWS Config Recorder kèm kho lưu trữ lịch sử cấu hình trên S3 và kích hoạt bộ AWS Managed Rules nền tảng.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Nghiên cứu cơ chế hoạt động của **AWS Config**: Configuration Recorder, Configuration Items (CI), Delivery Channel và lịch sử thay đổi (Config History) <br> - Phân tích bài toán tối ưu chi phí Config bằng cách ghi nhận có chọn lọc theo loại tài nguyên | 12/10/2026 | 12/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Tìm hiểu **AWS CloudTrail** và **Amazon CloudWatch Logs**: phân biệt nhật ký gọi API (Audit Log) với nhật ký thay đổi trạng thái cấu hình (Configuration Snapshot) | 13/10/2026 | 13/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Khảo sát danh mục AWS Managed Config Rules phục vụ kiểm tra tuân thủ cơ bản trên tài khoản | 14/10/2026 | 14/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - **Thực hành:** <br>&emsp; + Khởi tạo `S3 Config Bucket` và bật AWS Config Recorder trên Region `us-east-1` giới hạn trong nhóm tài nguyên mục tiêu <br>&emsp; + Kiểm tra các tệp Snapshot/History được AWS Config đẩy vào S3 | 15/10/2026 | 15/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - **Thực hành:** <br>&emsp; + Kích hoạt các AWS Managed Rules chuẩn (`iam-password-policy`, `root-account-mfa-enabled`, `s3-bucket-versioning-enabled`, `db-instance-backup-enabled`, `ec2-instance-no-public-ip`) <br>&emsp; + Quan sát trạng thái `Compliant` và `Noncompliant` đầu tiên trên bảng điều khiển | 16/10/2026 | 16/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Kết quả đạt được tuần 5:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hiểu rõ vòng đời của một `ConfigurationItem` khi tài nguyên thay đổi trên AWS và cách AWS Config lưu vết bất đồng bộ vào S3.
+- Cấu hình thành công AWS Config Recorder theo hướng tiết kiệm chi phí (chỉ ghi nhận đúng nhóm tài nguyên cần giám sát thay vì toàn bộ dịch vụ).
+- Triển khai và đọc hiểu kết quả đánh giá của các AWS Managed Rules, tạo nền tảng để kết hợp thêm Custom Lambda Rules.

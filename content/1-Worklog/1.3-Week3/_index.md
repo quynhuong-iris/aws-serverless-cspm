@@ -1,57 +1,28 @@
 ---
-title: "Week 3 Worklog"
-date: 2024-01-01
-weight: 1
+title: "Worklog Week 3"
+date: 2026-09-28
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Objectives for Week 3:
 
-### Week 3 Objectives:
-
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Master Amazon VPC network architecture and traffic filtering across subnet and instance boundaries.
+- Deep-dive into Security Group misconfigurations (`0.0.0.0/0` exposure) to prepare for automated compliance rule development.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Mon | - Study Amazon VPC design: CIDR planning, Public vs. Private Subnets <br> - Understand traffic routing via Route Tables, Internet Gateways, and NAT Gateways | 28/09/2026 | 28/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Tue | - Compare Security Groups (Stateful) and Network ACLs (Stateless) <br> - Analyze attack surfaces created by exposing SSH (`22`), RDP (`3389`), or database ports to `0.0.0.0/0` | 29/09/2026 | 29/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Wed | - Explore VPC Endpoints (Gateway & Interface) to keep AWS service traffic off the public internet <br> - Review VPC Flow Logs for network connection auditing | 30/09/2026 | 30/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thu | - **Hands-on:** <br>&emsp; + Build a multi-tier VPC (Public & Private Subnets) in `us-east-1` <br>&emsp; + Configure Route Tables and launch EC2 instances into target subnets | 01/10/2026 | 01/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Fri | - **Hands-on:** <br>&emsp; + Simulate insecure Security Group rules (`0.0.0.0/0`) and remediate them to restricted CIDR ranges <br>&emsp; + Inspect Security Group JSON structures via `aws ec2 describe-security-groups` | 02/10/2026 | 02/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-### Week 3 Achievements:
+### Achievements in Week 3:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Architected and deployed a segmented VPC separating public-facing and private workloads.
+- Examined the JSON schema of Security Group `IpPermissions` via CLI, identifying exact patterns for detecting risky open ports.
+- Clarified the containment relationship between Security Groups wrapping EC2 instances and subnet-level NACLs.

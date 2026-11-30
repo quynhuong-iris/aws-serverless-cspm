@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 9"
-date: 2024-01-01
-weight: 1
+date: 2026-11-09
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 9:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Hoàn thiện hai quy tắc tùy chỉnh còn lại cho lớp Lưu trữ & Cơ sở dữ liệu: `check_s3_public.py` và `check_rds_public.py`.
+- Xây dựng hàm `Lambda: Alert Formatter` để chuẩn hóa bản tin JSON thô của EventBridge thành email cảnh báo mạch lạc gửi qua SNS tới Gmail.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Phân tích payload `supplementaryConfiguration` và `configuration` của `AWS::S3::Bucket` <br> - Lập trình `rules/check_s3_public.py` kiểm tra trạng thái `PublicAccessBlockConfiguration` và quyền truy cập công khai trên Bucket | 09/11/2026 | 09/11/2026 | |
+| 3 | - Phân tích thuộc tính `configuration.publiclyAccessible` của `AWS::RDS::DBInstance` <br> - Lập trình `rules/check_rds_public.py` phát hiện khi RDS bị bật chế độ truy cập công khai (`true`), kèm hỗ trợ ngoại lệ `Exempt=true` | 10/11/2026 | 10/11/2026 | |
+| 4 | - Lập trình hàm **`Lambda: Alert Formatter`** bằng Python: trích xuất `configRuleName`, `resourceType`, `resourceId`, `annotation`, `resultRecordedTime` từ sự kiện EventBridge và xuất bản bản tin qua `sns:Publish` | 11/11/2026 | 11/11/2026 | |
+| 5 | - **Thực hành:** <br>&emsp; + Triển khai đủ bộ 4 Custom Rules (`check-ec2-tags`, `check-rds-public`, `check-s3-public`, `check-sg-ports`) trên AWS Config <br>&emsp; + Gắn `Lambda: Alert Formatter` làm Target của EventBridge Rule (`Filter: NON_COMPLIANT`) | 12/11/2026 | 12/11/2026 | |
+| 6 | - **Thực hành:** <br>&emsp; + Kiểm thử tắt Block Public Access trên S3 Bucket và bật Public Access trên RDS Instance <br>&emsp; + Kiểm tra định dạng email cảnh báo gửi về hộp thư `Security Admin (Gmail)` | 13/11/2026 | 13/11/2026 | |
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hoàn thiện 100% logic xử lý cho cả 4 quy tắc tùy chỉnh trọng yếu (`EC2 Tags`, `Security Group Open Ports`, `S3 Public`, `RDS Public`) cùng các AWS Managed Rules bổ trợ.
+- Triển khai thành công `Lambda: Alert Formatter`, biến chuỗi JSON phức tạp của AWS thành email cảnh báo dễ đọc, đầy đủ thông tin định danh tài nguyên và lý do vi phạm.
+- Toàn bộ luồng từ bước `1` đến bước `9` của kiến trúc CSPM đã chạy thông suốt trên môi trường AWS thực tế.

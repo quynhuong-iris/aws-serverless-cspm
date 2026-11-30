@@ -1,33 +1,28 @@
 ---
 title: "Workshop"
-date: 2024-01-01
+date: 2026-11-30
 weight: 5
 chapter: false
 pre: " <b> 5. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Hệ thống Quản lý Tư thế Bảo mật Đám mây Hướng sự kiện không máy chủ trên AWS
 
+#### Overview
 
-# Đảm bảo truy cập Hybrid an toàn đến S3 bằng cách sử dụng VPC endpoint
+**Event-Driven Serverless CSPM (Cloud Security Posture Management)** là giải pháp tự động hóa việc giám sát cấu hình và phát hiện sai lệch bảo mật theo thời gian thực trên AWS mà không cần duy trì máy chủ chạy 24/7.
 
-#### Tổng quan
+Trong bài thực hành này, bạn sẽ từng bước xây dựng, cấu hình và kiểm thử một đường ống giám sát tuân thủ hoàn toàn bằng các dịch vụ Serverless gốc của AWS (`AWS Config`, `AWS Lambda`, `Amazon EventBridge`, `Amazon SNS`) nhằm bảo vệ 4 nhóm tài nguyên hạ tầng trọng yếu (**Amazon S3**, **Amazon EC2**, **Security Groups**, **Amazon RDS**) và gửi cảnh báo chi tiết về Gmail chỉ sau khoảng 30–90 giây kể từ lúc phát sinh thay đổi cấu hình.
 
-**AWS PrivateLink** cung cấp kết nối riêng tư đến các dịch vụ aws từ VPCs hoặc trung tâm dữ liệu (on-premise) mà không làm lộ lưu lượng truy cập ra ngoài public internet.
-
-Trong bài lab này, chúng ta sẽ học cách tạo, cấu hình, và kiểm tra VPC endpoints để cho phép workload của bạn tiếp cận các dịch vụ AWS mà không cần đi qua Internet công cộng.
-
-Chúng ta sẽ tạo hai loại endpoints để truy cập đến Amazon S3: gateway vpc endpoint và interface vpc endpoint. Hai loại vpc endpoints này mang đến nhiều lợi ích tùy thuộc vào việc bạn truy cập đến S3 từ môi trường cloud hay từ trung tâm dữ liệu (on-premise).
-+ **Gateway** - Tạo gateway endpoint để gửi lưu lượng đến Amazon S3 hoặc DynamoDB using private IP addresses. Bạn điều hướng lưu lượng từ VPC của bạn đến gateway endpoint bằng các bảng định tuyến (route tables)
-+ **Interface** - Tạo interface endpoint để gửi lưu lượng đến các dịch vụ điểm cuối (endpoints) sử dụng Network Load Balancer để phân phối lưu lượng. Lưu lượng dành cho dịch vụ điểm cuối được resolved bằng DNS.
+Hệ thống kết hợp hai lớp đánh giá và định tuyến sự kiện chính để đảm bảo tính chính xác và tối ưu chi phí:
++ **AWS Config & Lambda Rule Evaluator** - Ghi nhận có chọn lọc các thay đổi cấu hình tài nguyên, lưu lịch sử vào Amazon S3 và chạy 9 quy tắc kiểm tra (bao gồm AWS Managed Rules và 4 Custom Python Rules có hỗ trợ cơ chế miễn trừ theo thẻ `Exempt=true`).
++ **Amazon EventBridge & Lambda Alert Formatter** - Lọc chính xác các sự kiện chuyển sang trạng thái `NON_COMPLIANT` để loại bỏ nhiễu thông báo hợp lệ, định dạng nội dung cảnh báo dễ đọc và phân phối tức thì qua Amazon SNS tới hộp thư của quản trị viên bảo mật.
 
 #### Nội dung
 
-1. [Tổng quan về workshop](5.1-Workshop-overview/)
-2. [Chuẩn bị](5.2-Prerequiste/)
-3. [Truy cập đến S3 từ VPC](5.3-S3-vpc/)
-4. [Truy cập đến S3 từ TTDL On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (làm thêm)](5.5-Policy/)
+1. [Tổng quan kiến trúc & Chi phí ước tính](5.1-Workshop-overview/)
+2. [Chuẩn bị hạ tầng nền tảng (S3, SNS & IAM)](5.2-Prerequisite/)
+3. [Cấu hình AWS Config & Quy tắc quản lý sẵn](5.3-Config-and-Managed-Rules/)
+4. [Triển khai Hàm đánh giá quy tắc và Luồng cảnh báo](5.4-Lambda-and-Alerting/)
+5. [Tạo tài nguyên kiểm thử và Xác minh toàn trình](5.5-Testing-and-Validation/)
 6. [Dọn dẹp tài nguyên](5.6-Cleanup/)

@@ -1,125 +1,111 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-29
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+# Bài thu hoạch “AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party”
 
 ### Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Cập nhật các xu hướng mới nhất về điện toán đám mây (Cloud), dữ liệu và trí tuệ nhân tạo (AI) trong hệ sinh thái AWS năm 2026.
+- Kết nối người tham dự tại TP.HCM theo dõi song song các phiên chia sẻ trọng tâm từ sự kiện chính **AWS Cloud & AI Day Hanoi 2026** (tổ chức ngày 29/09/2026).
+- Giới thiệu cách kết hợp giữa hạ tầng đám mây, nền tảng dữ liệu và AI tạo sinh (đặc biệt là **Agentic AI**) để hiện đại hóa ứng dụng và tối ưu quy trình phát triển phần mềm.
+- Tạo không gian giao lưu, trao đổi kinh nghiệm thực tế giữa cộng đồng công nghệ, các kỹ sư AWS và sinh viên yêu thích lĩnh vực Cloud/AI tại TP.HCM.
 
 ### Danh Sách Diễn Giả
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- **Đội ngũ Solutions Architects và kỹ sư công nghệ từ Amazon Web Services (AWS):** Trình bày tại phiên toàn thể (Keynote) và các phiên chuyên đề kỹ thuật (Sessions).
+- **Đại diện cộng đồng AWS tại TP.HCM:** Điều phối chương trình và dẫn dắt thảo luận trực tiếp tại điểm cầu Watch Party.
+*(Ghi chú: Bạn có thể bổ sung thêm tên cụ thể của 1–2 diễn giả ấn tượng nhất nếu có ghi chép lại trong buổi tham dự).*
 
 ### Nội Dung Nổi Bật
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### AI và Agentic AI trong phát triển phần mềm
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- Phiên chuyên đề ấn tượng nhất là **“Building software like never before with agentic AI” (DVT203)** diễn ra lúc 11:00.
+- Làm rõ sự chuyển dịch từ việc dùng AI chỉ để hỏi đáp đơn lẻ sang **Agentic AI** — các tác tử AI có khả năng tự lập kế hoạch, phối hợp công cụ và hỗ trợ giải quyết các tác vụ phức tạp xuyên suốt vòng đời phát triển phần mềm.
+- Nhấn mạnh yêu cầu kiểm soát, giám sát chặt chẽ và đảm bảo an toàn bảo mật khi đưa AI tự chủ vào quy trình xây dựng hệ thống thực tế.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### Cloud & Modern Applications (Ứng dụng hiện đại trên đám mây)
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- Phân tích cách doanh nghiệp xây dựng các ứng dụng linh hoạt, dễ mở rộng trên hạ tầng AWS thay vì duy trì kiến trúc nguyên khối cũ kỹ, khó bảo trì.
+- Làm rõ mối liên hệ giữa một nền tảng hạ tầng Cloud ổn định với tốc độ triển khai tính năng mới ra thị trường.
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+#### Data & Analytics (Dữ liệu và Phân tích)
 
-#### Domain-Driven Design (DDD)
+- Nhấn mạnh nguyên tắc cốt lõi: muốn ứng dụng AI hiệu quả thì nền tảng dữ liệu phải sạch, có cấu trúc rõ ràng và được quản trị chặt chẽ.
+- Giới thiệu tổng quan quy trình thu thập, lưu trữ và khai thác dữ liệu an toàn trên môi trường đám mây.
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+#### Migration & Modernization (Chuyển dịch và Hiện đại hóa hạ tầng)
 
-#### Event-Driven Architecture
-
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-#### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- Chỉ ra những hạn chế của hệ thống truyền thống như chi phí vận hành cao, khó mở rộng linh hoạt và tiềm ẩn nhiều lỗ hổng bảo mật lỗi thời.
+- Đề xuất lộ trình chuyển dịch từng bước lên đám mây kết hợp hiện đại hóa ứng dụng nhằm giảm thiểu rủi ro gián đoạn dịch vụ.
 
 ### Những Gì Học Được
 
-#### Tư Duy Thiết Kế
+#### Tư Duy Công Nghệ Và Bảo Mật
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+- **Nhìn hệ thống ở bức tranh tổng thể:** Trước đây khi học ngành An toàn thông tin trên trường, mình thường tiếp cận từng môn khá rời rạc như mạng máy tính, mật mã hay kiểm thử xâm nhập. Qua sự kiện, mình nhận ra Cloud, Data và AI luôn gắn kết chặt chẽ trong kiến trúc doanh nghiệp hiện đại.
+- **An toàn thông tin là nền tảng xuyên suốt:** Khi doanh nghiệp đưa dữ liệu lên Cloud và ứng dụng Agentic AI, bài toán quản lý định danh, phân quyền truy cập, bảo vệ dữ liệu và tuân thủ quy định càng trở nên cấp thiết hơn bao giờ hết.
 
-#### Kiến Trúc Kỹ Thuật
+#### Kiến Trúc & Kiến Thức Kỹ Thuật Cơ Bản
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+- Phân biệt rõ sự khác nhau giữa **Agentic AI** với các công cụ chatbot AI hỏi đáp thông thường mà sinh viên hay sử dụng.
+- Nắm được khung tư duy cơ bản về quy trình chuyển dịch hệ thống lên đám mây (**Migration**) và lý do doanh nghiệp cần hiện đại hóa ứng dụng (**Modernization**).
+- Hiểu rõ hơn vai trò của **Solutions Architect** — người thiết kế kiến trúc vừa giải quyết bài toán kinh doanh vừa cân bằng giữa hiệu năng, chi phí và bảo mật.
 
-#### Chiến Lược Hiện Đại Hóa
+#### Định Hướng Nghề Nghiệp Cho Sinh Viên Năm 3
 
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+- Nhận thấy ngành An toàn thông tin không chỉ giới hạn ở các vị trí truyền thống như SOC Analyst hay Pentester mà còn mở rộng mạnh sang mảng **Cloud Security** và **AI Security**.
+- Xác định rằng kiến thức trên giảng đường là nền tảng quan trọng, nhưng để sẵn sàng cho kỳ thực tập sắp tới thì cần chủ động tự học và thực hành trực tiếp trên các dịch vụ Cloud thực tế.
 
-### Ứng Dụng Vào Công Việc
+### Ứng Dụng Vào Học Tập Và Công Việc
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+- **Củng cố lại kiến thức nền tảng:** Ôn tập kỹ hơn các môn mạng máy tính, hệ điều hành và cơ sở dữ liệu vì đây là gốc rễ để hiểu đúng bản chất khi cấu hình bảo mật trên Cloud.
+- **Thực hành làm quen với AWS:** Chủ động học theo lộ trình nền tảng của AWS (như Cloud Practitioner) và tự tay dựng các bài lab cơ bản để làm quen với giao diện quản trị cũng như thuật ngữ chuyên ngành.
+- **Áp dụng có kiểm soát vào đồ án môn học:** Thử nghiệm các công cụ AI để hỗ trợ rà soát lỗi và cấu trúc tài liệu trong bài tập lớn, đồng thời tuân thủ nguyên tắc bảo mật không đưa thông tin nhạy cảm hoặc khóa bí mật lên các công cụ công cộng.
+- **Chuẩn bị cho kỳ thực tập năm cuối:** Bổ sung mảng **Cloud Security** vào lộ trình tự học cá nhân để nâng cao năng lực chuyên môn khi ứng tuyển vị trí thực tập sinh An toàn thông tin.
 
-### Trải nghiệm trong event
+### Trải Nghiệm Trong Event
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+Tham dự **“AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party”** từ lúc check-in đầu giờ sáng (07:30) đến hết buổi trưa là một trải nghiệm rất đáng nhớ và thiết thực đối với mình. Dù là nữ sinh viên năm 3 có học lực ở mức trung bình và chưa có nhiều kinh nghiệm thực chiến về Cloud, buổi sự kiện vẫn giúp mình mở rộng góc nhìn và có định hướng rõ ràng hơn cho chặng đường sắp tới.
 
 #### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
+
+- Các diễn giả từ AWS trình bày mạch lạc, đi thẳng vào vấn đề và lồng ghép nhiều ví dụ thực tế từ doanh nghiệp.
+- Một số nội dung kỹ thuật chuyên sâu trong các phiên Sessions diễn ra khá nhanh khiến mình chưa thể nắm bắt hết trọn vẹn ngay tại chỗ, nhưng mình đã chủ động ghi chú lại các từ khóa trọng tâm để về nhà tra cứu và thực hành thêm.
 
 #### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
+
+- Việc theo dõi phiên **DVT203** về Agentic AI giúp mình hình dung rõ nét hơn cách các tác tử AI đang thay đổi quy trình làm việc của lập trình viên và kỹ sư hệ thống.
+- Mình cũng hiểu được lý do các doanh nghiệp luôn ưu tiên hiện đại hóa hạ tầng và chuẩn hóa dữ liệu trước khi triển khai AI trên diện rộng.
 
 #### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
+
+- Sự kiện mang lại góc nhìn thực tế về hệ sinh thái dịch vụ AWS — từ hạ tầng tính toán, lưu trữ, phân tích dữ liệu đến các giải pháp AI tạo sinh.
+- Mình nhận ra bản thân cần đổi mới phương pháp học, kết hợp giữa lý thuyết trên lớp với việc trực tiếp trải nghiệm các công cụ mà doanh nghiệp đang vận hành.
 
 #### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
+
+- Không khí tại điểm cầu Watch Party ở TP.HCM rất gần gũi và cởi mở. Trong giờ giải lao (**Networking break**) và bữa trưa (**Networking lunch**), mình có cơ hội lắng nghe các anh chị lập trình viên, kỹ sư DevOps và các bạn sinh viên đi trước chia sẻ kinh nghiệm học tập cũng như đi làm.
+- Những chia sẻ chân thành từ mọi người giúp mình giảm bớt cảm giác tự ti vì xuất phát điểm chưa giỏi và có thêm động lực kiên trì rèn luyện từng bước.
 
 #### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+
+- Công nghệ Cloud và AI đang thay đổi rất nhanh; sinh viên ngành An toàn thông tin nếu không chủ động cập nhật sẽ dễ bị tụt lại phía sau.
+- Không cần phải giỏi tất cả mọi thứ ngay lập tức, điều quan trọng nhất là nắm chắc kiến thức nền tảng, hiểu đúng bản chất vấn đề và kiên trì thực hành từng chút một.
+- Tham gia các sự kiện cộng đồng như Watch Party là cách hiệu quả để tự đánh giá lỗ hổng kiến thức của bản thân và xác định đúng trọng tâm cần học trong thời gian tới.
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+
+![Vé tham dự AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](event1_5.png)
+
+![Check-in tại AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](even1_3.jpg)
+
+![Tại điểm cầu TP.HCM](event1_4.jpg)
+
+
+> Tổng thể, sự kiện không chỉ mang lại những cập nhật mới về xu hướng Cloud và Agentic AI mà còn giúp mình thay đổi tư duy học tập, nhận ra vai trò thiết yếu của bảo mật đám mây và tiếp thêm sự tự tin cho hành trình theo đuổi ngành An toàn thông tin.

@@ -1,57 +1,28 @@
 ---
-title: "Week 12 Worklog"
-date: 2024-01-01
-weight: 2
+title: "Worklog Week 12"
+date: 2026-11-30
+weight: 12
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Objectives for Week 12:
 
-### Week 12 Objectives:
-
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Conduct a final quality audit across all project deliverables, 12-week worklogs, architecture diagrams, and demo recordings for on-time submission before **14/12/2026**.
+- Avoid introducing new technical topics; focus on consistency verification, lab cleanup, and internship wrap-up.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Mon | - Verify end-to-end consistency across source code (`CSPM-CONFIG-RULE-EVALUATOR` and `Alert Formatter`), architecture diagrams, and documentation <br> - No new technical topics | 30/11/2026 | 30/11/2026 | |
+| Tue | - Audit formatting and completeness across all 12 bilingual worklog files against program guidelines | 01/12/2026 | 01/12/2026 | |
+| Wed | - Verify public/reviewer access permissions for the GitHub repository, demo video link, and attached artifacts <br> - No new content added | 02/12/2026 | 02/12/2026 | |
+| Thu | - Clean up temporary demo resources in AWS and verify AWS Budgets to ensure zero lingering charges | 03/12/2026 | 03/12/2026 | |
+| Fri | - Submit the complete project package and worklogs via the official portal and archive submission confirmation before the **14/12/2026** deadline <br> - No new technical topics | 04/12/2026 | 14/12/2026 | |
 
-### Week 12 Achievements:
+### Achievements in Week 12:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Completed final verification and submitted the **Event-Driven Serverless CSPM on AWS** project and all 12-week worklogs ahead of the **14/12/2026** deadline.
+- Left the AWS environment clean, secure, and free of unintended post-project costs.
+- Concluded the 12-week First Cloud AI Journey internship with a fully functional, real-time cloud security posture monitoring system.

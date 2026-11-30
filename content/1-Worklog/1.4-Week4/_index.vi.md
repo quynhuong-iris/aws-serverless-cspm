@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 4"
-date: 2024-01-01
-weight: 1
+date: 2026-10-05
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 4:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm vững các lớp phòng vệ dữ liệu trên Amazon S3 và cơ sở dữ liệu quan hệ Amazon RDS.
+- Xác định rõ các thuộc tính cấu hình gây lộ dữ liệu công khai trên S3 Bucket và RDS DB Instance để đưa vào bộ quy tắc giám sát.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Nghiên cứu cơ chế kiểm soát truy cập trên Amazon S3: Block Public Access (cấp Bucket & Account), Bucket Policy và ACLs <br> - Phân tích các sự cố rò rỉ dữ liệu thực tế do cấu hình sai quyền đọc/ghi công khai | 05/10/2026 | 05/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Tìm hiểu mã hóa dữ liệu lưu trữ (SSE-S3, SSE-KMS) và bật S3 Versioning để chống xóa/ghi đè dữ liệu nhật ký <br> - Tìm hiểu thiết kế S3 Bucket chuyên dụng lưu trữ log kiểm toán | 06/10/2026 | 06/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Nghiên cứu bảo mật cơ sở dữ liệu Amazon RDS: thuộc tính `PubliclyAccessible`, Subnet Group, mã hóa lưu trữ và Automated Backups <br> - Phân tích rủi ro khi đặt RDS ở trạng thái công khai trên Internet | 07/10/2026 | 07/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - **Thực hành:** <br>&emsp; + Tạo S3 Bucket bật đầy đủ 4 thiết lập Block Public Access và Bucket Versioning <br>&emsp; + Kiểm thử hành vi chặn truy cập khi thử gán Policy công khai | 08/10/2026 | 08/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - **Thực hành:** <br>&emsp; + Khởi tạo RDS DB Instance thử nghiệm ở chế độ Private (`PubliclyAccessible = false`) <br>&emsp; + Kiểm tra siêu dữ liệu cấu hình S3 và RDS qua AWS CLI để chuẩn bị cho bước tự động hóa | 09/10/2026 | 09/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Kết quả đạt được tuần 4:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hiểu rõ sự tương tác giữa S3 Block Public Access, Bucket Policy và ACL trong việc ngăn chặn truy cập trái phép.
+- Nắm chắc cách cấu hình an toàn cho Amazon RDS, đặc biệt là việc giữ `PubliclyAccessible = false` và bật sao lưu tự động.
+- Tổng hợp được bộ 4 nhóm tài nguyên mục tiêu cần giám sát liên tục: `AWS::S3::Bucket`, `AWS::EC2::Instance`, `AWS::EC2::SecurityGroup` và `AWS::RDS::DBInstance`.

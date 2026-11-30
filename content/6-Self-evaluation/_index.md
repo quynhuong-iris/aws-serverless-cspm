@@ -1,39 +1,37 @@
 ---
-title: "Self-Assessment"
-date: 2024-01-01
+title: "Self-Evaluation"
+date: 2026-11-30
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+During my internship at **Amazon Web Services Vietnam Company Limited** from **September 14, 2026** to **November 30, 2026**, I had the opportunity to experience a professional working environment and gradually apply foundational Information Security knowledge from university to practical cloud scenarios.
 
-During my internship at **[Company/Organization Name]** from **[start date]** to **[end date]**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **[briefly describe the main project or task]**, through which I improved my skills in **[list skills: programming, analysis, reporting, communication, etc.]**.  
+Starting out as a student with an average academic background and limited hands-on deployment experience, I independently took on and completed an individual project: **Building an Event-Driven Serverless Cloud Security Posture Management (CSPM) System**. Because I worked on this project solo without a dedicated project team, I initially faced uncertainty and lacked confidence in my technical decisions. However, reading official documentation, writing Python evaluation functions, configuring AWS monitoring services, and authoring bilingual technical documentation helped me steadily improve my self-learning ability, debugging mindset, and perseverance.
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+Regarding work ethic, I consistently respected workplace policies, maintained a receptive attitude, and actively sought feedback from my mentor and colleagues to refine my work step by step.
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
+To reflect objectively and modestly on my internship journey, I evaluate myself based on the criteria below:
 
-| No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
-| 1   | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ✅    | ☐    | ☐       |
-| 2   | **Ability to learn**                | Ability to absorb new knowledge and learn quickly                                                | ☐    | ✅    | ☐       |
-| 3   | **Proactiveness**                   | Taking initiative, seeking out tasks without waiting for instructions                            | ✅    | ☐    | ☐       |
-| 4   | **Sense of responsibility**         | Completing tasks on time and ensuring quality                                                    | ✅    | ☐    | ☐       |
-| 5   | **Discipline**                      | Adhering to schedules, rules, and work processes                                                 | ☐    | ☐    | ✅       |
-| 6   | **Progressive mindset**             | Willingness to receive feedback and improve oneself                                              | ☐    | ✅    | ☐       |
-| 7   | **Communication**                   | Presenting ideas and reporting work clearly                                                      | ☐    | ✅    | ☐       |
-| 8   | **Teamwork**                        | Working effectively with colleagues and participating in teams                                   | ✅    | ☐    | ☐       |
-| 9   | **Professional conduct**            | Respecting colleagues, partners, and the work environment                                        | ✅    | ☐    | ☐       |
-| 10  | **Problem-solving skills**          | Identifying problems, proposing solutions, and showing creativity                                | ☐    | ✅    | ☐       |
-| 11  | **Contribution to project/team**    | Work effectiveness, innovative ideas, recognition from the team                                  | ✅    | ☐    | ☐       |
-| 12  | **Overall**                         | General evaluation of the entire internship period                                               | ✅    | ☐    | ☐       |
+| No. | Criteria | Description | Very Good | Good | Average |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Professional Knowledge & Skills** | Industry understanding, practical application, tool proficiency, work quality | ☐ | ✅ | ☐ |
+| 2 | **Learning Ability** | Absorbing new concepts and adapting quickly | ☐ | ✅ | ☐ |
+| 3 | **Proactiveness** | Self-studying and taking initiative without waiting for step-by-step instructions | ✅ | ☐ | ☐ |
+| 4 | **Sense of Responsibility** | Completing assigned tasks on time and ensuring quality | ✅ | ☐ | ☐ |
+| 5 | **Discipline** | Adhering to working hours, regulations, and workflows | ☐ | ✅ | ☐ |
+| 6 | **Growth Mindset** | Openness to feedback and continuous self-improvement | ✅ | ☐ | ☐ |
+| 7 | **Communication** | Presenting ideas and reporting progress clearly | ☐ | ☐ | ✅ |
+| 8 | **Teamwork & Collaboration** | Working effectively with colleagues *(Individual project; interaction was primarily with my mentor)* | ☐ | ✅ | ☐ |
+| 9 | **Professional Conduct** | Respecting colleagues, partners, and the workplace environment | ✅ | ☐ | ☐ |
+| 10 | **Problem-Solving Mindset** | Identifying root causes, proposing solutions, and adapting | ☐ | ☐ | ✅ |
+| 11 | **Project/Organization Contribution** | Work effectiveness, practical improvements, and recognition | ☐ | ✅ | ☐ |
+| 12 | **Overall** | General assessment of the entire internship process | ☐ | ✅ | ☐ |
 
-### Needs Improvement
+### Areas for Improvement
 
-* Strengthen discipline and strictly comply with the rules and regulations of the company or any organization  
-* Improve problem-solving thinking  
-* Enhance communication skills in both daily interactions and professional contexts, including handling situations effectively
+- **Strengthen technical depth and self-confidence:** Continue building hands-on expertise in cloud security, Infrastructure as Code (CloudFormation), and Python scripting to present and defend technical solutions with greater confidence.
+- **Sharpen troubleshooting and problem-solving skills:** Improve systematic root-cause analysis when debugging service permissions or event flows rather than relying heavily on trial and error.
+- **Enhance communication and reporting clarity:** Ask targeted questions earlier when encountering technical blockers and practice expressing ideas more concisely in daily discussions and documentation.
+- **Maintain discipline and time management:** Break down milestones into smaller, structured tasks to sustain steady progress when working independently.

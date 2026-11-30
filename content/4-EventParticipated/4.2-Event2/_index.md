@@ -1,126 +1,107 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-10-02
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Event Recap: “Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam”
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Share forward-looking insights into the future of Cloud Computing and Artificial Intelligence (AI) in Vietnam and globally.
+- Highlight practical lessons in architecting, building, and operating large-scale distributed systems with high reliability and strong security.
+- Inspire innovation and guide engineering mindsets among Vietnamese tech students, developers, and young systems engineers.
+- Create a direct bridge for dialogue between a world-renowned technology leader and the local developer community.
 
-### Speakers
+### Speakers & Moderator
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **Dr. Werner Vogels** – Vice President & Chief Technology Officer (VP & CTO) at Amazon.
+- **Mr. Huynh Hoang Long** – Host / Moderator, representing the AWS Study Group community.
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Digital Transformation Landscape and Cloud & AI Opportunities in Vietnam
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- Highlighted the strong growth potential of Vietnam's technology ecosystem, driven by a young, energetic engineering workforce capable of rapidly adopting new technologies.
+- Emphasized how cloud computing democratizes technology—enabling SMEs, startups, and students to access massive compute power and advanced AI models without heavy upfront physical infrastructure costs.
 
-#### Transitioning to modern application architecture – Microservices
+#### Building Resilient and Fault-Tolerant Systems
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- Core philosophy: **"Everything fails, all the time."** Modern systems should never be designed assuming failure won't happen; instead, they must be architected to recover automatically and maintain continuous operation when failures occur.
+- **Frugal Architecture:** Balancing performance, operational cost, and sustainability rather than over-provisioning resources wastefully.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Security as a Core Foundation (Security by Design)
 
-#### Domain-Driven Design (DDD)
+- In the Cloud and AI era, information security cannot be treated as an afterthought at the end of development—it must be embedded directly into architectural design from day one.
+- Strict data governance when adopting Generative AI: safeguarding data privacy, enforcing Identity and Access Management (IAM), and protecting enterprise assets against leaks or model exploitation.
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+#### The Role of Engineers in the AI Era
 
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- AI does not replace software or security engineers; rather, it acts as a productivity multiplier that automates repetitive tasks such as boilerplate coding, testing, and anomaly detection.
+- Human engineers bring irreplaceable value through real-world problem solving, deep systems understanding, holistic architectural thinking, and risk judgment.
 
 ### Key Takeaways
 
-#### Design Mindset
+#### Systems & Design Thinking
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- **Problem-first approach:** Always start from the real-world user or societal problem to solve rather than chasing technology hype.
+- **Design for Failure:** Reframed how I view **Availability** within the Information Security CIA triad (Confidentiality – Integrity – Availability)—a truly secure system must withstand hardware faults, network disruptions, and availability attacks.
 
-#### Technical Architecture
+#### Cloud Architecture & Information Security
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+- **Shared Responsibility Model:** Clarified the security boundary between the cloud provider (AWS) and the customer regarding data protection, service configurations, and identity management.
+- **Distributed Systems Security:** Recognized that as systems scale out, the expanding attack surface demands automated monitoring, centralized logging, and rapid incident response.
+- **AI Risks and Opportunities in Security:** AI can accelerate vulnerability detection and log anomaly analysis, while simultaneously introducing new challenges in input data protection and preventing AI misuse.
 
-#### Modernization Strategy
+#### Career Orientation
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- Continuously master core computer science fundamentals (networking, operating systems, distributed architectures, and cryptography), as tools evolve rapidly while foundational principles endure.
+- Self-confidence and proactive global engagement are essential for Vietnamese students—especially women in engineering and information security—to thrive in international tech environments.
 
-### Applying to Work
+### Application to Study and Career Preparation
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Apply to 3rd-year coursework projects:** Prototype academic projects on AWS while enforcing Least Privilege with IAM, encrypting sensitive data, and setting up baseline monitoring.
+- **Explore Cloud Security & DevSecOps:** Study how to embed automated security checks into cloud development pipelines in preparation for upcoming On-the-Job Training (OJT) internships.
+- **Use AI tools responsibly:** Leverage AI assistants to digest technical documentation and perform preliminary code security reviews, while always verifying logic independently.
+- **Plan a certification roadmap:** Prepare for foundational cloud credentials (such as AWS Certified Cloud Practitioner, progressing toward AWS Certified Security – Specialty) to combine Information Security expertise with cloud infrastructure.
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Attending the **Fireside Chat with Dr. Werner** on October 2, 2026, at **Bitexco Financial Tower** was an unforgettable milestone for me as a third-year female Information Security student. The intimate fireside format offered candid technical perspectives and tremendous motivation:
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Learning Directly from a Global Tech Pioneer
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+- Listening to Dr. Werner Vogels—Amazon's CTO—share insights with humility, clarity, and deep technical rigor was truly inspiring.
+- His real-world stories of operating global-scale infrastructure helped bridge the gap between university lectures and production engineering realities.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+#### A Fresh Perspective for Information Security Students
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+- Previously, I viewed security primarily through traditional network defense or penetration testing lenses. This session broadened my perspective toward **Cloud Security** and **Resilient Architecture**, where security is inseparable from system design and service continuity.
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+#### Inspiration for Women Pursuing Technology
 
-#### Some event photos
-*Add your event photos here*  
+- Women remain underrepresented in both Information Security and cloud infrastructure. Experiencing the vibrant energy of the event and hearing messages championing diversity in engineering strengthened my confidence in my chosen field.
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+#### Connecting with the AWS Study Group Community
+
+- The event provided a valuable opportunity to meet experienced engineers, specialists, and fellow students from the AWS Study Group community.
+- Through the interactive Q&A session, I learned how to ask sharper technical questions and built meaningful connections for my upcoming internship and career journey.
+
+### Lessons Learned
+
+- **Strong fundamentals are key:** No matter how fast Cloud and AI advance, mastering core systems and security principles enables engineers to adapt sustainably.
+- **Security must go hand in hand with architecture:** A modern security practitioner must not only hunt for vulnerabilities, but also understand how cloud systems operate to design secure architectures from the ground up.
+- **Step proactively outside your comfort zone:** Engaging in tech communities, attending industry events, and practicing in real cloud environments help close the gap between third-year coursework and enterprise expectations.
+
+
+#### Event Photos
+
+![Event ticket for Fireside Chat with Dr. Werner](event2_1.png)
+
+![Check-in at Fireside Chat with Dr. Werner](event2_2.jpg)
+
+![Fireside discussion session with Dr. Werner Vogels](event2_3.jpg)
+
+> Overall, the Fireside Chat with Dr. Werner Vogels not only deepened my appreciation for resilient system design and **Security by Design**, but also inspired me with greater confidence to pursue a career in cloud security.

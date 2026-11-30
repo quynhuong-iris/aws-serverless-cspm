@@ -1,57 +1,28 @@
 ---
-title: "Week 4 Worklog"
-date: 2024-01-01
-weight: 1
+title: "Worklog Week 4"
+date: 2026-10-05
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Objectives for Week 4:
 
-### Week 4 Objectives:
-
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Master data protection controls across Amazon S3 object storage and Amazon RDS relational databases.
+- Pinpoint exact configuration attributes responsible for public exposure on S3 Buckets and RDS DB Instances for automated compliance checks.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Mon | - Study Amazon S3 access control layers: Block Public Access (bucket & account level), Bucket Policies, and ACLs <br> - Analyze real-world data exposure incidents caused by misconfigured public buckets | 05/10/2026 | 05/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Tue | - Study server-side encryption (SSE-S3, SSE-KMS) and S3 Versioning to protect audit logs against tampering <br> - Design dedicated S3 bucket policies for centralized log delivery | 06/10/2026 | 06/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Wed | - Study Amazon RDS security controls: `PubliclyAccessible` flag, DB Subnet Groups, storage encryption, and automated backups <br> - Evaluate risks of exposing database endpoints publicly | 07/10/2026 | 07/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thu | - **Hands-on:** <br>&emsp; + Create an S3 bucket with all four Block Public Access settings and Versioning enabled <br>&emsp; + Test access denial behavior when attempting to attach public read policies | 08/10/2026 | 08/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Fri | - **Hands-on:** <br>&emsp; + Launch a test RDS DB Instance in private mode (`PubliclyAccessible = false`) <br>&emsp; + Inspect S3 and RDS configuration metadata via AWS CLI | 09/10/2026 | 09/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-### Week 4 Achievements:
+### Achievements in Week 4:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Mastered how S3 Block Public Access overrides permissive Bucket Policies and ACLs to prevent accidental public leaks.
+- Learned how to secure Amazon RDS instances by enforcing `PubliclyAccessible = false` and automated backups.
+- Defined the four core AWS resource types for continuous posture monitoring: `AWS::S3::Bucket`, `AWS::EC2::Instance`, `AWS::EC2::SecurityGroup`, and `AWS::RDS::DBInstance`.

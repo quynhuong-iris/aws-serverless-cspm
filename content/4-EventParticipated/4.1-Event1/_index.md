@@ -1,126 +1,110 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-29
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Event Recap: “AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party”
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Stay updated on the latest 2026 trends across Cloud Computing, Data, and Artificial Intelligence (AI) within the AWS ecosystem.
+- Enable attendees in Ho Chi Minh City to follow key live-streamed sessions from the main **AWS Cloud & AI Day Hanoi 2026** event (held on September 29, 2026).
+- Showcase how combining cloud infrastructure, governed data platforms, and Generative AI (especially **Agentic AI**) modernizes applications and streamlines engineering workflows.
+- Foster networking and knowledge sharing among tech professionals, AWS engineers, and students interested in Cloud and AI in Ho Chi Minh City.
 
 ### Speakers
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **AWS Solutions Architects and Technical Engineers:** Delivered the Keynote and deep-dive technical sessions from the main stage.
+- **AWS Community Representatives in HCMC:** Facilitated the local Watch Party venue and led interactive group discussions.
+*(Note: You may add the names of 1–2 specific speakers who stood out most to you during the sessions).*
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### AI and Agentic AI in Software Development
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- The standout technical session was **“Building software like never before with agentic AI” (DVT203)** at 11:00 AM.
+- Highlighted the shift from single-turn conversational AI chatbots to **Agentic AI**—autonomous AI agents capable of planning, orchestrating tools, and executing multi-step tasks across the software development lifecycle.
+- Emphasized the critical importance of guardrails, observability, and security controls when integrating autonomous AI into production workflows.
 
-#### Transitioning to modern application architecture – Microservices
+#### Cloud & Modern Applications
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- Explored how organizations build resilient, scalable applications on AWS instead of maintaining rigid legacy monoliths.
+- Clarified the direct link between reliable cloud foundations and faster feature delivery to end users.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Data & Analytics
 
-#### Domain-Driven Design (DDD)
+- Reinforced a core principle: effective AI adoption depends on clean, well-structured, and properly governed data foundations.
+- Provided an overview of secure data ingestion, storage, and analytics patterns in the cloud.
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+#### Migration & Modernization
 
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- Examined the operational bottlenecks of traditional on-premises infrastructure, including high maintenance costs, limited scalability, and outdated security postures.
+- Outlined phased cloud migration and application modernization strategies to minimize service disruption.
 
 ### Key Takeaways
 
-#### Design Mindset
+#### Technology & Security Mindset
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- **Seeing the bigger architectural picture:** Previously, in my university Information Security courses, I tended to view subjects like networking, cryptography, and penetration testing in isolation. This event helped me see how Cloud, Data, and AI are tightly interconnected in modern enterprise systems.
+- **Security as a foundational layer:** As organizations migrate to the cloud and adopt Agentic AI, identity governance, access control, data protection, and compliance become more critical than ever.
 
-#### Technical Architecture
+#### Foundational Architecture & Technical Concepts
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+- Understood how **Agentic AI** differs from everyday prompt-and-response AI chatbots commonly used by students.
+- Grasped the baseline framework for cloud **Migration** and why organizations pursue application **Modernization**.
+- Gained clearer insight into the role of a **Solutions Architect**—designing systems that balance business goals, performance, cost, and security.
 
-#### Modernization Strategy
+#### Career Orientation as a Junior (3rd-Year) Student
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- Realized that Information Security career paths extend well beyond traditional SOC or Penetration Testing roles into rapidly growing domains like **Cloud Security** and **AI Security**.
+- Recognized that while university coursework builds essential theory, preparing for an internship requires proactive hands-on practice with real cloud services.
 
-### Applying to Work
+### Application to Study and Future Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Strengthen core fundamentals:** Review computer networking, operating systems, and databases more thoroughly, as they form the bedrock for understanding cloud security controls.
+- **Build hands-on AWS familiarity:** Follow foundational AWS learning paths (such as Cloud Practitioner) and practice basic labs to become comfortable with the AWS Console and cloud terminology.
+- **Apply AI responsibly in coursework:** Experiment with AI tools to assist with code review and documentation formatting in academic projects while strictly avoiding uploading sensitive data or secrets to public tools.
+- **Prepare for senior-year internships:** Incorporate **Cloud Security** into my self-study roadmap to strengthen my profile for Information Security internship applications.
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Attending **“AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party”** from morning check-in (07:30 AM) through the afternoon wrap-up was a memorable and rewarding experience. As a third-year female Information Security student with an average academic standing and limited prior cloud experience, the event broadened my perspective and gave me practical direction.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Learning from Experienced Speakers
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+- AWS speakers delivered well-structured presentations grounded in real enterprise use cases.
+- Some advanced technical segments moved quickly and were challenging to absorb completely on the spot, so I took notes on key terms to research and practice afterward.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+#### Practical Technical Exposure
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+- Following session **DVT203** on Agentic AI gave me a concrete picture of how AI agents are reshaping developer and systems engineering workflows.
+- I also gained a better understanding of why enterprises prioritize infrastructure modernization and data governance before scaling AI initiatives.
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+#### Adopting Modern Tools
 
-#### Some event photos
-*Add your event photos here*  
+- The event offered a realistic view of the AWS service ecosystem—spanning compute, storage, analytics, and generative AI.
+- It motivated me to shift my study habits from passively reading lecture slides to actively experimenting with industry-standard cloud tools.
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+#### Networking and Community Exchange
+
+- The atmosphere at the HCMC Watch Party was welcoming and approachable. During the **Networking break** and **Networking lunch**, I had the chance to listen to developers, DevOps engineers, and senior students share candid advice about learning and working in tech.
+- Hearing their experiences helped ease my self-doubt about not being an expert yet and encouraged me to keep improving step by step.
+
+#### Lessons Learned
+
+- Cloud and AI technologies evolve rapidly; Information Security students must proactively keep learning to avoid falling behind.
+- You do not need to master everything overnight—what matters most is building solid fundamentals, understanding core concepts, and practicing consistently.
+- Community events like Watch Parties are a great way to identify personal knowledge gaps and set clear learning priorities.
+
+#### Event Photos
+
+![Event ticket for AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](event1_5.png)
+
+![Check-in at AWS Cloud and AI Day Hanoi 2026 - HCMC Watch Party](even1_3.jpg)
+
+![At the HCMC Watch Party venue](event1_4.jpg)
+
+> Overall, the event not only kept me up to date on Cloud and Agentic AI trends, but also reshaped how I approach learning, highlighted the vital role of cloud security, and gave me greater confidence in pursuing a career in Information Security.

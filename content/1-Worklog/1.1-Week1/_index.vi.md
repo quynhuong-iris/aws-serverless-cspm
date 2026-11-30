@@ -1,59 +1,29 @@
 ---
 title: "Worklog Tuần 1"
-date: 2024-01-01
+date: 2026-09-14
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 1:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Hòa nhập môi trường thực tập tại First Cloud AI Journey (FCAJ) và nắm bắt quy trình làm việc nhóm.
+- Làm quen kiến trúc cốt lõi của AWS, thiết lập công cụ dòng lệnh (CLI) và tiếp cận tư duy Mô hình Trách nhiệm Chia sẻ (Shared Responsibility Model).
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tham gia buổi định hướng đầu khóa cùng mentor và các thành viên FCAJ <br> - Tìm hiểu quy định báo cáo tiến độ, quy chuẩn đặt tên tài nguyên và bảo mật tài khoản thực tập | 14/09/2026 | 14/09/2026 | |
+| 3 | - Nghiên cứu hạ tầng toàn cầu của AWS (Regions, Availability Zones, Edge Locations) <br> - Phân tích Mô hình Trách nhiệm Chia sẻ giữa AWS và khách hàng đối với cấu hình hạ tầng | 15/09/2026 | 15/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Khởi tạo tài khoản AWS phục vụ thực hành <br> - Cài đặt AWS CLI v2 và cấu hình profile làm việc trên máy cá nhân <br> - **Thực hành:** <br>&emsp; + Tạo profile CLI bằng `aws configure` <br>&emsp; + Kiểm tra danh tính phiên làm việc qua `aws sts get-caller-identity` | 16/09/2026 | 16/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Khảo sát nhóm dịch vụ hạ tầng trọng yếu dưới góc độ vận hành & bảo mật: <br>&emsp; + Amazon EC2 (Instance, AMI, EBS, Key Pair) <br>&emsp; + Amazon S3 & Amazon RDS ở mức tổng quan <br> - Tìm hiểu cơ chế gắn thẻ tài nguyên (Resource Tagging) phục vụ quản trị | 17/09/2026 | 17/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - **Thực hành:** <br>&emsp; + Khởi chạy máy ảo EC2 thử nghiệm trên Region `us-east-1` <br>&emsp; + Truy cập từ xa qua SSH và kiểm tra thông tin cấu hình qua AWS CLI <br>&emsp; + Dọn dẹp tài nguyên sau bài lab để tránh phát sinh chi phí ngoài ý muốn | 18/09/2026 | 18/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Kết quả đạt được tuần 1:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Nắm vững ranh giới trách nhiệm bảo mật trên đám mây, đặc biệt là trách nhiệm của người dùng trong việc kiểm soát cấu hình dịch vụ (Security *in* the Cloud).
+- Hoàn tất thiết lập tài khoản AWS và môi trường dòng lệnh AWS CLI v2 để thao tác song song với giao diện AWS Management Console.
+- Thành thạo các lệnh CLI cơ bản phục vụ kiểm tra danh tính tài khoản, truy vấn thông tin Region và quản lý vòng đời máy ảo EC2.
+- Hình thành thói quen gắn thẻ phân loại và thu hồi tài nguyên ngay sau mỗi phiên thực hành.

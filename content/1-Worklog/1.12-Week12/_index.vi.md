@@ -1,58 +1,28 @@
 ---
 title: "Worklog Tuần 12"
-date: 2024-01-01
-weight: 2
+date: 2026-11-30
+weight: 12
 chapter: false
-pre: " <b> 1.12 </b> "
+pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
 ### Mục tiêu tuần 12:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Tổng rà soát lần cuối toàn bộ hồ sơ sản phẩm dự án, worklog 12 tuần, sơ đồ kiến trúc và video demo để nộp bài đúng hạn trước mốc **14/12/2026**.
+- Không tiếp nhận kiến thức mới; tập trung kiểm tra tính nhất quán, thu hồi tài nguyên thử nghiệm và tổng kết quá trình thực tập.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Kiểm tra tính đồng bộ giữa mã nguồn (`CSPM-CONFIG-RULE-EVALUATOR` và `Alert Formatter`), sơ đồ kiến trúc và tài liệu mô tả <br> - Không học kiến thức mới | 30/11/2026 | 30/11/2026 | |
+| 3 | - Rà soát định dạng và nội dung toàn bộ 12 tuần worklog (song ngữ Việt – Anh), đảm bảo đúng cấu trúc báo cáo của chương trình | 01/12/2026 | 01/12/2026 | |
+| 4 | - Kiểm tra quyền truy cập công khai của kho mã nguồn GitHub, liên kết video demo và các tệp đính kèm <br> - Không học thêm nội dung mới | 02/12/2026 | 02/12/2026 | |
+| 5 | - Dọn dẹp các tài nguyên thử nghiệm trên tài khoản AWS và kiểm tra lại bảng điều khiển AWS Budgets để đảm bảo không phát sinh chi phí tồn đọng | 03/12/2026 | 03/12/2026 | |
+| 6 | - Nộp hoàn chỉnh toàn bộ sản phẩm dự án và worklog lên hệ thống quy định, lưu trữ xác nhận hoàn thành trước hạn chót **14/12/2026** <br> - Không học kiến thức mới | 04/12/2026 | 14/12/2026 | |
 
 ### Kết quả đạt được tuần 12:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hoàn tất kiểm tra chéo và nộp đầy đủ bộ sản phẩm dự án **Event-Driven Serverless CSPM trên AWS** cùng worklog 12 tuần đúng thời hạn quy định (**14/12/2026**).
+- Đảm bảo tài khoản AWS sạch sẽ, an toàn và không phát sinh chi phí ngoài kiểm soát sau khi bàn giao.
+- Khép lại trọn vẹn lộ trình 12 tuần thực tập tại First Cloud AI Journey với một hệ thống giám sát bảo mật đám mây hoạt động thực tế.

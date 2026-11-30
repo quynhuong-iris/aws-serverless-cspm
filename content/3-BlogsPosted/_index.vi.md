@@ -1,22 +1,15 @@
 ---
 title: "Các bài blogs đã đăng"
-date: 2024-01-01
+date: 2026-11-30
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}  
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+Dưới đây là tổng hợp các bài viết chia sẻ kiến thức và kinh nghiệm triển khai thực tế về bảo mật đám mây AWS mà mình đã đăng tải trên cộng đồng [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj):
 
-Tại đây sẽ là phần liệt kê, giới thiệu các blogs mà các bạn đã đăng trên [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). Ví dụ:
+### [Blog 1 - TRUY CẬP EC2 PRIVATE BẰNG AWS SSM SESSION MANAGER](3.1-Blog1/)
+Bài viết giới thiệu giải pháp kết nối trực tiếp vào các EC2 Instance nằm trong Private Subnet thông qua AWS Systems Manager (SSM) Session Manager mà không cần dựng Bastion Host, không mở cổng SSH `22` và không phải quản lý khóa `.pem`. Giải pháp tận dụng cơ chế đảo ngược kết nối qua cổng Outbound HTTPS (`443`), hỗ trợ mạng kín với VPC Interface Endpoints và lưu vết kiểm toán tập trung lên S3/CloudWatch Logs theo mô hình Zero Trust.
 
-###  [Blog 1 - SESSION POLICIES TRONG AMAZON EKS POD IDENTITY](3.1-Blog1/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
-
-###  [Blog 2 - ...](3.2-Blog2/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
-
-###  [Blog 3 - ...](3.3-Blog3/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+### [Blog 2 - TỰ DỰNG HỆ THỐNG CSPM SERVERLESS TRÊN AWS CẢNH BÁO VỀ SLACK](3.2-Blog2/)
+Bài viết chia sẻ cách tự xây dựng hệ thống giám sát sai lệch cấu hình hướng sự kiện (Event-Driven Serverless CSPM) bằng CloudTrail, EventBridge và AWS Lambda để phát hiện các thay đổi rủi ro như mở cổng SSH `22`/`3389` ra `0.0.0.0/0`, tắt Block Public Access trên S3 hay bật Public RDS và gửi cảnh báo về Slack chỉ sau 5–15 giây với chi phí tối ưu.

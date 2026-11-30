@@ -1,19 +1,21 @@
 ---
 title : "Giới thiệu"
-date : 2024-01-01 
+date : 2026-11-30
 weight : 1
 chapter : false
 pre : " <b> 5.1. </b> "
 ---
 
-#### Giới thiệu về VPC Endpoint
+#### Giới thiệu về Hệ thống Quản lý Tư thế Bảo mật Đám mây Hướng sự kiện
 
-+ Điểm cuối VPC (endpoint) là thiết bị ảo. Chúng là các thành phần VPC có thể mở rộng theo chiều ngang, dự phòng và có tính sẵn sàng cao. Chúng cho phép giao tiếp giữa tài nguyên điện toán của bạn và dịch vụ AWS mà không gây ra rủi ro về tính sẵn sàng.
-+ Tài nguyên điện toán đang chạy trong VPC có thể truy cập Amazon S3 bằng cách sử dụng điểm cuối Gateway. Interface Endpoint  PrivateLink có thể được sử dụng bởi tài nguyên chạy trong VPC hoặc tại TTDL.
++ Quản lý Tư thế Bảo mật Đám mây Hướng sự kiện không máy chủ là kiến trúc tự động hóa việc giám sát cấu hình và phát hiện sai lệch bảo mật theo thời gian thực trên nền tảng AWS. Hệ thống vận hành theo cơ chế phản ứng ngay khi có thay đổi tài nguyên mà không cần duy trì máy chủ kiểm tra chạy liên tục 24/7.
++ Giải pháp kết hợp bộ ghi nhận cấu hình tài nguyên của AWS với các hàm xử lý mã nguồn Python và bộ định tuyến sự kiện để phát hiện kịp thời 4 nhóm rủi ro cấu hình phổ biến trên **Amazon S3**, **Amazon EC2**, **Nhóm bảo mật mạng** và **Amazon RDS**, đồng thời gửi cảnh báo chi tiết tới hộp thư của quản trị viên bảo mật trong khoảng 30–90 giây.
 
-#### Tổng quan về workshop
-Trong workshop này, bạn sẽ sử dụng hai VPC.
-+ **"VPC Cloud"** dành cho các tài nguyên cloud như Gateway endpoint và EC2 instance để kiểm tra.
-+ **"VPC On-Prem"** mô phỏng môi trường truyền thống như nhà máy hoặc trung tâm dữ liệu của công ty. Một EC2 Instance chạy phần mềm StrongSwan VPN đã được triển khai trong "VPC On-prem" và được cấu hình tự động để thiết lập đường hầm VPN Site-to-Site với AWS Transit Gateway. VPN này mô phỏng kết nối từ một vị trí tại TTDL (on-prem) với AWS cloud. Để giảm thiểu chi phí, chỉ một phiên bản VPN được cung cấp để hỗ trợ workshop này. Khi lập kế hoạch kết nối VPN cho production workloads của bạn, AWS khuyên bạn nên sử dụng nhiều thiết bị VPN để có tính sẵn sàng cao.
+#### Tổng quan về bài thực hành
 
-![overview](/images/5-Workshop/5.1-Workshop-overview/diagram1.png)
+Trong bài thực hành này, bạn sẽ xây dựng một kiến trúc không máy chủ gồm 5 phân vùng chức năng hoạt động khép kín trên vùng dịch vụ `us-east-1`:
+
++ **Lớp ghi nhận và đánh giá tuân thủ** sử dụng bộ ghi nhận cấu hình của AWS để theo dõi có chọn lọc các tài nguyên trọng yếu, lưu trữ lịch sử cấu hình vào kho lưu trữ đối tượng và kích hoạt hàm đánh giá quy tắc tùy chỉnh (kiểm tra thẻ bắt buộc trên máy chủ ảo, cổng mở công khai trên nhóm bảo mật, quyền truy cập công khai trên kho lưu trữ và cơ sở dữ liệu, kèm cơ chế miễn trừ theo thẻ `Exempt=true`).
++ **Lớp định tuyến và cảnh báo thời gian thực** sử dụng bộ định tuyến sự kiện để lọc duy nhất các trạng thái vi phạm tuân thủ, chuyển tiếp dữ liệu sang hàm biên soạn thông báo dễ đọc và gửi thư cảnh báo qua dịch vụ thông báo của AWS tới hộp thư quản trị viên. Toàn bộ quá trình được giám sát nhật ký thực thi, phân quyền theo nguyên tắc đặc quyền tối thiểu và theo dõi ngưỡng chi tiêu tự động.
+
+![Tổng quan kiến trúc hệ thống](cspm-architecture.png)

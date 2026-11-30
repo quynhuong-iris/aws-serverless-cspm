@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 10"
-date: 2024-01-01
-weight: 2
+date: 2026-11-16
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 10:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Thực thi bộ kịch bản kiểm thử toàn diện (QA Test Cases) cho cả 4 Custom Rules, bao gồm kiểm thử chuyển đổi trạng thái gửi mail và cơ chế miễn trừ `Exempt=true`.
+- Siết chặt phân quyền IAM tối thiểu cho từng hàm Lambda và kiểm tra chi phí vận hành thực tế qua AWS Budgets.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Xây dựng bộ kịch bản kiểm thử chi tiết cho 4 nhóm quy tắc (`TC-EC2`, `TC-RDS`, `TC-S3`, `TC-SG`), bao phủ các trạng thái `COMPLIANT`, `NON_COMPLIANT`, khôi phục cấu hình và miễn trừ `Exempt=true` | 16/11/2026 | 16/11/2026 | |
+| 3 | - Thực thi kiểm thử thực tế trên `us-east-1`: quy chuẩn hóa quy trình đưa tài nguyên về `COMPLIANT` trước khi tạo lỗi mới để kích hoạt đúng sự kiện `ComplianceChangeNotification` gửi mail | 17/11/2026 | 17/11/2026 | |
+| 4 | - Rà soát và tách biệt IAM Execution Role cho hai hàm Lambda: <br>&emsp; + `Lambda: Rule Evaluator` chỉ có quyền đọc cấu hình và `config:PutEvaluations` <br>&emsp; + `Lambda: Alert Formatter` chỉ có quyền `sns:Publish` trên ARN của topic `cspm-security-alerts` | 18/11/2026 | 18/11/2026 | |
+| 5 | - **Thực hành:** <br>&emsp; + Kiểm tra nhật ký tập trung trên **Amazon CloudWatch Logs** của cả hai hàm Lambda, đảm bảo không rò rỉ dữ liệu nhạy cảm trong log <br>&emsp; + Đối chiếu số lượng Configuration Items ghi nhận với cảnh báo **AWS Budgets** | 19/11/2026 | 19/11/2026 | |
+| 6 | - **Thực hành:** <br>&emsp; + Chạy kiểm thử hồi quy toàn bộ 4 rule sau khi siết quyền IAM <br>&emsp; + Khắc phục triệt để các lỗi biên và chốt phiên bản mã nguồn ổn định | 20/11/2026 | 20/11/2026 | |
 
 ### Kết quả đạt được tuần 10:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hoàn tất kiểm thử thực tế và xác nhận 100% các kịch bản vi phạm đều gửi cảnh báo chính xác về Gmail, trong khi các tài nguyên gắn `Exempt=true` được miễn trừ an toàn mà không gây nhiễu hộp thư.
+- Áp dụng triệt để nguyên tắc Least Privilege cho từng thành phần Serverless, loại bỏ các quyền mặc định dư thừa.
+- Hệ thống vận hành ổn định, chi phí ghi nhận của AWS Config nằm gọn trong ngưỡng kiểm soát của AWS Budgets.

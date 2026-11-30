@@ -1,31 +1,28 @@
 ---
 title: "Workshop"
-date: 2024-01-01
+date: 2026-11-30
 weight: 5
 chapter: false
 pre: " <b> 5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# Secure Hybrid Access to S3 using VPC Endpoints
+# Event-Driven Serverless CSPM on AWS
 
 #### Overview
 
-**AWS PrivateLink** provides private connectivity to AWS services from VPCs and your on-premises networks, without exposing your traffic to the Public Internet.
+**Event-Driven Serverless CSPM (Cloud Security Posture Management)** provides automated configuration auditing and real-time misconfiguration detection on AWS without relying on always-on servers.
 
-In this lab, you will learn how to create, configure, and test VPC endpoints that enable your workloads to reach AWS services without traversing the Public Internet.
+In this lab, you will build, configure, and test an end-to-end compliance monitoring pipeline using native AWS Serverless services (`AWS Config`, `AWS Lambda`, `Amazon EventBridge`, and `Amazon SNS`) to safeguard four core infrastructure resource types (**Amazon S3**, **Amazon EC2**, **Security Groups**, and **Amazon RDS**) and deliver actionable violation alerts to Gmail within roughly 30–90 seconds of a configuration change.
 
-You will create two types of endpoints to access Amazon S3: a Gateway VPC endpoint, and an Interface VPC endpoint. These two types of VPC endpoints offer different benefits depending on if you are accessing Amazon S3 from the cloud or your on-premises location
-+ **Gateway** - Create a gateway endpoint to send traffic to Amazon S3 or DynamoDB using private IP addresses.You route traffic from your VPC to the gateway endpoint using route tables.
-+ **Interface** - Create an interface endpoint to send traffic to endpoint services that use a Network Load Balancer to distribute traffic. Traffic destined for the endpoint service is resolved using DNS.
+The architecture pairs two primary evaluation and event-routing layers to maintain accuracy and keep operating costs low:
++ **AWS Config & Lambda Rule Evaluator** - Selectively records resource configuration changes, archives history snapshots in Amazon S3, and evaluates 9 compliance rules (combining AWS Managed Rules and 4 Custom Python Rules with unified `Exempt=true` tag-based bypass support).
++ **Amazon EventBridge & Lambda Alert Formatter** - Filters strictly for `NON_COMPLIANT` state transitions to suppress `COMPLIANT` noise, formats human-readable security alerts, and dispatches them via Amazon SNS to the Security Admin's inbox.
 
 #### Content
 
-1. [Workshop overview](5.1-Workshop-overview)
-2. [Prerequiste](5.2-Prerequiste/)
-3. [Access S3 from VPC](5.3-S3-vpc/)
-4. [Access S3 from On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (Bonus)](5.5-Policy/)
-6. [Clean up](5.6-Cleanup/)
+1. [Workshop Overview & Estimated Cost](5.1-Workshop-overview/)
+2. [Provision Base Infrastructure (S3, SNS & IAM)](5.2-Prerequisite/)
+3. [Configure AWS Config & Managed Rules](5.3-Config-and-Managed-Rules/)
+4. [Deploy Rule Evaluator Functions and Alerting Pipeline](5.4-Lambda-and-Alerting/)
+5. [Provision Test Resources and End-to-End Validation](5.5-Testing-and-Validation/)
+6. [Resource Cleanup](5.6-Cleanup/)

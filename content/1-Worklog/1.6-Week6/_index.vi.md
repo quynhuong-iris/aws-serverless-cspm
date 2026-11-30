@@ -1,58 +1,55 @@
 ---
+title: "Worklog Week 5"
+date: 2026-10-12
+weight: 5
+chapter: false
+pre: " <b> 1.5. </b> "
+---
+
+### Objectives for Week 5:
+
+- Master AWS auditing, logging, and continuous configuration compliance services (AWS Config, CloudTrail, CloudWatch).
+- Deploy an AWS Config Recorder with an S3 Config History bucket and enable baseline AWS Managed Config Rules.
+
+### Tasks to be carried out this week:
+
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Mon | - Study **AWS Config** internals: Configuration Recorder, Configuration Items (CIs), Delivery Channel, and Config History <br> - Analyze cost optimization strategies via selective resource type recording | 12/10/2026 | 12/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Tue | - Study **AWS CloudTrail** and **Amazon CloudWatch Logs**: differentiate API activity auditing from resource configuration state snapshots | 13/10/2026 | 13/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Wed | - Survey AWS Managed Config Rules for baseline account security hygiene | 14/10/2026 | 14/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thu | - **Hands-on:** <br>&emsp; + Create the dedicated `S3 Config Bucket` and enable AWS Config Recorder in `us-east-1` scoped to target resource types <br>&emsp; + Verify configuration history files delivered to S3 | 15/10---
 title: "Worklog Tuần 6"
-date: 2024-01-01
-weight: 1
+date: 2026-10-19
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 6:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm vững lập trình hướng sự kiện (Event-Driven Architecture) với bộ ba dịch vụ **AWS Lambda**, **Amazon EventBridge** và **Amazon SNS**.
+- Xây dựng thành công đường ống chuyển tiếp sự kiện cảnh báo tự động từ AWS Config sang hộp thư Gmail của quản trị viên.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Nghiên cứu **AWS Lambda** với runtime Python (`boto3`): cấu trúc `event`, `context`, biến môi trường và cơ chế ghi log tự động ra CloudWatch Logs <br> - Tìm hiểu luồng gọi hàm đồng bộ và bất đồng bộ | 19/10/2026 | 19/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Nghiên cứu **Amazon EventBridge**: Event Bus mặc định, cấu trúc JSON của sự kiện `Config Rules Compliance Change` và cách viết Event Pattern lọc chính xác trạng thái `NON_COMPLIANT` | 20/10/2026 | 20/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Nghiên cứu **Amazon SNS** (Simple Notification Service): tạo Topic chuẩn, cơ chế xác nhận Email Subscription và giới hạn độ dài tiêu đề email (`100` ký tự) | 21/10/2026 | 21/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - **Thực hành:** <br>&emsp; + Khởi tạo SNS Topic `cspm-security-alerts` và xác nhận địa chỉ Gmail nhận thông báo <br>&emsp; + Viết hàm Lambda thử nghiệm gọi `sns.publish()` bằng `boto3` | 22/10/2026 | 22/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - **Thực hành:** <br>&emsp; + Tạo EventBridge Rule bắt sự kiện thay đổi tuân thủ từ `aws.config` với bộ lọc `complianceType: ["NON_COMPLIANT"]` <br>&emsp; + Kiểm thử kích hoạt chuỗi EventBridge → Lambda → SNS → Gmail thành công | 23/10/2026 | 23/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+- Làm chủ cách lọc sự kiện theo mẫu (Event Pattern) trên Amazon EventBridge để loại bỏ thông báo nhiễu (`COMPLIANT` / `NOT_APPLICABLE`), chống tình trạng "bội thực cảnh báo" (Alert Fatigue).
+- Xây dựng và xác nhận hoạt động thông suốt của kênh gửi cảnh báo `Amazon SNS (cspm-security-alerts)` về Gmail.
+- Sẵn sàng tích hợp hai hàm Lambda chuyên biệt: một hàm đánh giá quy tắc tùy chỉnh và một hàm định dạng bản tin cảnh báo./2026 | 15/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Fri | - **Hands-on:** <br>&emsp; + Enable baseline AWS Managed Rules (`iam-password-policy`, `root-account-mfa-enabled`, `s3-bucket-versioning-enabled`, `db-instance-backup-enabled`, `ec2-instance-no-public-ip`) <br>&emsp; + Inspect initial `Compliant` and `Noncompliant` findings in the AWS Config console | 16/10/2026 | 16/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+### Achievements in Week 5:
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Understood the lifecycle of a `ConfigurationItem` upon resource modification and how AWS Config asynchronously delivers history snapshots to S3.
+- Deployed a cost-optimized AWS Config Recorder scoped strictly to critical resource types.
+- Activated and interpreted baseline AWS Managed Rules, setting the stage for custom Python-based rule evaluation.

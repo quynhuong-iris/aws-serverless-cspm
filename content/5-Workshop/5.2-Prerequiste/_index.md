@@ -216,27 +216,25 @@ Add the following IAM permission policy to your user account to deploy and clean
 
 ```
 
-#### Provision resources using CloudFormation
+#### Provision Base Infrastructure via AWS Management Console
 
-In this lab, we will use **N.Virginia region (us-east-1)**.
+During the current development and testing phase, all foundational system resources are provisioned manually through the **AWS Management Console** in the **N. Virginia (`us-east-1`)** region to simplify step-by-step monitoring, configuration tuning, and debugging of each component.
 
-To prepare the workshop environment, deploy this **CloudFormation Template** (click link): [PrivateLinkWorkshop ](https://us-east-1.console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/quickcreate?templateURL=https://s3.us-east-1.amazonaws.com/reinvent-endpoints-builders-session/Nested.yaml&stackName=PLCloudSetup). Accept all of the defaults when deploying the template. 
+Provision the following three core components sequentially:
 
-![create stack](/images/5-Workshop/5.2-Prerequisite/create-stack1.png)
+1. **Create Configuration History Bucket (Amazon S3):**
+   + Open the **Amazon S3** service and choose **Create bucket** named `cspm-config-history-<account-id>-us-east-1`.
+   + Keep **Block all public access** enabled and configure a Lifecycle rule to automatically delete old configuration snapshots after 30 days.
 
-+ Tick 2 acknowledgement boxes
-+ Choose **Create stack**
+![Create S3 bucket via AWS Management Console](S3.png)
 
-![create stack](/images/5-Workshop/5.2-Prerequisite/create-stack2.png)
+2. **Create Alert Topic and Confirm Gmail Subscription (Amazon SNS):**
+   + Open the **Amazon SNS** service and create a **Standard** topic named `cspm-security-alerts`.
+   + Create a new subscription with the **Email** protocol, enter the Security Admin's Gmail address, then open Gmail and click **Confirm subscription** in the confirmation email from AWS.
 
-The **ClouddFormation** deployment requires about 15 minutes to complete.
+![Create SNS topic and confirm Gmail subscription](SNStopic.png)
 
-![complete](/images/5-Workshop/5.2-Prerequisite/complete.png)
+3. **Create Execution IAM Roles (AWS IAM):**
+   + Manually create three dedicated IAM roles following the principle of least privilege: a role for the configuration recorder (`CSPM-AWSConfig-Role`), a role for the rule evaluation function (`CSPM-RuleEvaluator-Role`), and a role for the alert formatting function (`CSPM-AlertFormatter-Role`).
 
-+ **2 VPCs** have been created
-
-![vpcs](/images/5-Workshop/5.2-Prerequisite/vpcs.png)
-
-+ **3 EC2s** have been created
-
-![EC2](/images/5-Workshop/5.2-Prerequisite/ec2.png)
+![Create IAM execution roles](IAMroles.png)

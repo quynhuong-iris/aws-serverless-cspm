@@ -1,18 +1,21 @@
 ---
-title : "Introduction"
-date : 2024-01-01 
-weight : 1 
+title : "Workshop Overview"
+date : 2026-11-30
+weight : 1
 chapter : false
 pre : " <b> 5.1. </b> "
 ---
 
-#### VPC endpoints
-+ **VPC endpoints** are virtual devices. They are horizontally scaled, redundant, and highly available VPC components. They allow communication between your compute resources and AWS services without imposing availability risks.
-+ Compute resources running in VPC can access  **Amazon S3**  using a Gateway endpoint. PrivateLink interface endpoints can be used by compute resources running in VPC or on-premises.
+#### Introduction to Event-Driven Serverless CSPM
 
-#### Workshop overview
-In this workshop, you will use two VPCs. 
-+ **"VPC Cloud"** is for cloud resources such as a  **Gateway endpoint** and an EC2 instance to test with. 
-+ **"VPC On-Prem"** simulates an on-premises environment such as a factory or corporate datacenter. An EC2 instance running strongSwan VPN software has been deployed in "VPC On-prem" and automatically configured to establish a Site-to-Site VPN tunnel with AWS Transit Gateway. This VPN simulates connectivity from an on-premises location to the AWS cloud. To minimize costs, only one VPN instance is provisioned to support this workshop. When planning VPN connectivity for your production workloads, AWS recommends using multiple VPN devices for high availability.
++ **Event-Driven Serverless CSPM (Cloud Security Posture Management)** is an architecture that automates configuration auditing and real-time misconfiguration detection on AWS. It reacts immediately to infrastructure changes without requiring always-on scanning servers.
++ The solution combines **AWS Config** with serverless **AWS Lambda** functions and **Amazon EventBridge** to detect four common misconfiguration risks across **Amazon S3**, **Amazon EC2**, **Security Groups**, and **Amazon RDS**, delivering actionable email alerts to the Security Admin within approximately 30–90 seconds.
 
-![overview](/images/5-Workshop/5.1-Workshop-overview/diagram1.png)
+#### Workshop Overview
+
+In this lab, you will deploy a five-layer serverless architecture operating end-to-end in the `us-east-1` region:
+
++ **Recording & Compliance Evaluation Layer** uses **AWS Config** to selectively track critical resource types, archive configuration history snapshots in **Amazon S3**, and invoke a custom Python **Rule Evaluator** Lambda function (checking required EC2 tags, open Security Group ports, public S3 buckets, and publicly accessible RDS instances, with unified `Exempt=true` tag-based bypass support).
++ **Event Routing & Real-Time Alerting Layer** uses **Amazon EventBridge** to filter strictly for `NON_COMPLIANT` state transitions, pass violation details to an **Alert Formatter** Lambda function, and publish human-readable notifications through **Amazon SNS** to Gmail. The entire workflow is backed by centralized execution logging, least-privilege IAM roles, and automated budget alerts.
+
+![Architecture Overview](cspm-architecture.png)

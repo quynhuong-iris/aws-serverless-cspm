@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 11"
-date: 2024-01-01
-weight: 2
+date: 2026-11-23
+weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 11:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Hoàn thiện sơ đồ kiến trúc kỹ thuật chuẩn AWS (Draw.io), chuỗi tài liệu kỹ thuật/blog chia sẻ kinh nghiệm và kịch bản kiểm thử.
+- Quay và dựng hoàn chỉnh video demo thực tế quá trình phát hiện lỗi cấu hình và gửi cảnh báo về Gmail.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Chuẩn hóa sơ đồ kiến trúc trên Draw.io theo đúng chuẩn biểu tượng AWS: phân tách 5 khung vùng (`AWS Cloud`, `Region us-east-1`, `Monitoring & Logging`, `Security & Identity`, `FinOps & Cost`), đánh số luồng `1`–`9` và phân biệt nét liền/nét đứt | 23/11/2026 | 23/11/2026 | |
+| 3 | - Biên soạn tài liệu kỹ thuật chuyên sâu và bài viết tổng quan về kiến trúc **Event-Driven Serverless CSPM trên AWS**, kèm hướng dẫn triển khai và bộ test case kiểm thử | 24/11/2026 | 24/11/2026 | |
+| 4 | - Xây dựng kịch bản quay video demo chi tiết: chuẩn bị tài nguyên mẫu sạch, sắp xếp bố cục màn hình đối chiếu trực tiếp AWS Config, CloudWatch Logs và Gmail | 25/11/2026 | 25/11/2026 | |
+| 5 | - **Thực hành:** <br>&emsp; + Quay video demo thực tế các tình huống mở sai port Security Group (`0.0.0.0/0`), tắt Block Public Access S3, bật Public RDS và chứng minh cơ chế miễn trừ `Exempt=true` <br>&emsp; + Biên tập video, tối ưu nhịp độ và kiểm tra chất lượng hiển thị | 26/11/2026 | 26/11/2026 | |
+| 6 | - **Thực hành:** <br>&emsp; + Rà soát bảo mật kho mã nguồn và hình ảnh sơ đồ (che/ẩn thông tin nhạy cảm như Account ID thật trước khi công khai) <br>&emsp; + Hoàn thiện tài liệu `README.md` và cấu trúc thư mục bàn giao | 27/11/2026 | 27/11/2026 | |
 
 ### Kết quả đạt được tuần 11:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Hoàn tất bản vẽ kiến trúc hệ thống sắc nét, chuẩn xác về mặt logic luồng dữ liệu đồng bộ/bất đồng bộ và phân vùng dịch vụ.
+- Hoàn thành bộ tài liệu kỹ thuật, bài viết chia sẻ kiến trúc và bảng kịch bản kiểm thử đầy đủ.
+- Xuất bản thành công video demo chứng minh hệ thống phát hiện sai lệch cấu hình và gửi cảnh báo về Gmail theo thời gian thực.

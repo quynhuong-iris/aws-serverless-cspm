@@ -1,213 +1,113 @@
 ---
 title : "Các bước chuẩn bị"
-date : 2024-01-01 
+date : 2026-11-30
 weight : 2
 chapter : false
 pre : " <b> 5.2. </b> "
 ---
 
-#### IAM permissions
-Gắn IAM permission policy sau vào tài khoản aws user của bạn để triển khai và dọn dẹp tài nguyên trong workshop này.
-```
+#### Phân quyền truy cập IAM
+
+Gắn chính sách phân quyền dưới đây vào tài khoản người dùng của bạn để đủ quyền triển khai và dọn dẹp tài nguyên trong bài thực hành này.
+
+```json
 {
     "Version": "2012-10-17",
     "Statement": [
         {
-            "Sid": "VisualEditor0",
+            "Sid": "CSPMWorkshopDeploymentPolicy",
             "Effect": "Allow",
             "Action": [
-                "cloudformation:*",
-                "cloudwatch:*",
-                "ec2:AcceptTransitGatewayPeeringAttachment",
-                "ec2:AcceptTransitGatewayVpcAttachment",
-                "ec2:AllocateAddress",
-                "ec2:AssociateAddress",
-                "ec2:AssociateIamInstanceProfile",
-                "ec2:AssociateRouteTable",
-                "ec2:AssociateSubnetCidrBlock",
-                "ec2:AssociateTransitGatewayRouteTable",
-                "ec2:AssociateVpcCidrBlock",
-                "ec2:AttachInternetGateway",
-                "ec2:AttachNetworkInterface",
-                "ec2:AttachVolume",
-                "ec2:AttachVpnGateway",
-                "ec2:AuthorizeSecurityGroupEgress",
+                "budgets:CreateBudget",
+                "budgets:DeleteBudget",
+                "budgets:DescribeBudgets",
+                "budgets:ModifyBudget",
+                "cloudformation:CreateStack",
+                "cloudformation:DeleteStack",
+                "cloudformation:DescribeStackEvents",
+                "cloudformation:DescribeStacks",
+                "cloudformation:GetTemplate",
+                "cloudformation:ValidateTemplate",
+                "config:DeleteConfigRule",
+                "config:DeleteConfigurationRecorder",
+                "config:DeleteDeliveryChannel",
+                "config:DescribeConfigRules",
+                "config:DescribeConfigurationRecorders",
+                "config:DescribeDeliveryChannels",
+                "config:PutConfigRule",
+                "config:PutConfigurationRecorder",
+                "config:PutDeliveryChannel",
+                "config:PutEvaluations",
+                "config:StartConfigurationRecorder",
+                "config:StopConfigurationRecorder",
                 "ec2:AuthorizeSecurityGroupIngress",
-                "ec2:CreateClientVpnEndpoint",
-                "ec2:CreateClientVpnRoute",
-                "ec2:CreateCustomerGateway",
-                "ec2:CreateDhcpOptions",
-                "ec2:CreateFlowLogs",
-                "ec2:CreateInternetGateway",
-                "ec2:CreateLaunchTemplate",
-                "ec2:CreateNetworkAcl",
-                "ec2:CreateNetworkInterface",
-                "ec2:CreateNetworkInterfacePermission",
-                "ec2:CreateRoute",
-                "ec2:CreateRouteTable",
                 "ec2:CreateSecurityGroup",
-                "ec2:CreateSubnet",
-                "ec2:CreateSubnetCidrReservation",
                 "ec2:CreateTags",
-                "ec2:CreateTransitGateway",
-                "ec2:CreateTransitGatewayPeeringAttachment",
-                "ec2:CreateTransitGatewayPrefixListReference",
-                "ec2:CreateTransitGatewayRoute",
-                "ec2:CreateTransitGatewayRouteTable",
-                "ec2:CreateTransitGatewayVpcAttachment",
-                "ec2:CreateVpc",
-                "ec2:CreateVpcEndpoint",
-                "ec2:CreateVpcEndpointConnectionNotification",
-                "ec2:CreateVpcEndpointServiceConfiguration",
-                "ec2:CreateVpnConnection",
-                "ec2:CreateVpnConnectionRoute",
-                "ec2:CreateVpnGateway",
-                "ec2:DeleteCustomerGateway",
-                "ec2:DeleteFlowLogs",
-                "ec2:DeleteInternetGateway",
-                "ec2:DeleteNetworkInterface",
-                "ec2:DeleteNetworkInterfacePermission",
-                "ec2:DeleteRoute",
-                "ec2:DeleteRouteTable",
                 "ec2:DeleteSecurityGroup",
-                "ec2:DeleteSubnet",
-                "ec2:DeleteSubnetCidrReservation",
                 "ec2:DeleteTags",
-                "ec2:DeleteTransitGateway",
-                "ec2:DeleteTransitGatewayPeeringAttachment",
-                "ec2:DeleteTransitGatewayPrefixListReference",
-                "ec2:DeleteTransitGatewayRoute",
-                "ec2:DeleteTransitGatewayRouteTable",
-                "ec2:DeleteTransitGatewayVpcAttachment",
-                "ec2:DeleteVpc",
-                "ec2:DeleteVpcEndpoints",
-                "ec2:DeleteVpcEndpointServiceConfigurations",
-                "ec2:DeleteVpnConnection",
-                "ec2:DeleteVpnConnectionRoute",
-                "ec2:Describe*",
-                "ec2:DetachInternetGateway",
-                "ec2:DisassociateAddress",
-                "ec2:DisassociateRouteTable",
-                "ec2:GetLaunchTemplateData",
-                "ec2:GetTransitGatewayAttachmentPropagations",
-                "ec2:ModifyInstanceAttribute",
-                "ec2:ModifySecurityGroupRules",
-                "ec2:ModifyTransitGatewayVpcAttachment",
-                "ec2:ModifyVpcAttribute",
-                "ec2:ModifyVpcEndpoint",
-                "ec2:ReleaseAddress",
-                "ec2:ReplaceRoute",
-                "ec2:RevokeSecurityGroupEgress",
+                "ec2:DescribeInstances",
+                "ec2:DescribeSecurityGroups",
+                "ec2:DescribeSubnets",
+                "ec2:DescribeVpcs",
                 "ec2:RevokeSecurityGroupIngress",
                 "ec2:RunInstances",
-                "ec2:StartInstances",
-                "ec2:StopInstances",
-                "ec2:UpdateSecurityGroupRuleDescriptionsEgress",
-                "ec2:UpdateSecurityGroupRuleDescriptionsIngress",
-                "iam:AddRoleToInstanceProfile",
+                "ec2:TerminateInstances",
+                "events:DeleteRule",
+                "events:DescribeRule",
+                "events:PutRule",
+                "events:PutTargets",
+                "events:RemoveTargets",
                 "iam:AttachRolePolicy",
-                "iam:CreateInstanceProfile",
                 "iam:CreatePolicy",
                 "iam:CreateRole",
-                "iam:DeleteInstanceProfile",
                 "iam:DeletePolicy",
                 "iam:DeleteRole",
                 "iam:DeleteRolePolicy",
                 "iam:DetachRolePolicy",
-                "iam:GetInstanceProfile",
                 "iam:GetPolicy",
                 "iam:GetRole",
                 "iam:GetRolePolicy",
-                "iam:ListPolicyVersions",
-                "iam:ListRoles",
                 "iam:PassRole",
                 "iam:PutRolePolicy",
-                "iam:RemoveRoleFromInstanceProfile",
+                "lambda:AddPermission",
                 "lambda:CreateFunction",
                 "lambda:DeleteFunction",
-                "lambda:DeleteLayerVersion",
                 "lambda:GetFunction",
-                "lambda:GetLayerVersion",
                 "lambda:InvokeFunction",
-                "lambda:PublishLayerVersion",
+                "lambda:RemovePermission",
+                "lambda:UpdateFunctionCode",
+                "lambda:UpdateFunctionConfiguration",
                 "logs:CreateLogGroup",
                 "logs:DeleteLogGroup",
                 "logs:DescribeLogGroups",
                 "logs:PutRetentionPolicy",
-                "route53:ChangeTagsForResource",
-                "route53:CreateHealthCheck",
-                "route53:CreateHostedZone",
-                "route53:CreateTrafficPolicy",
-                "route53:DeleteHostedZone",
-                "route53:DisassociateVPCFromHostedZone",
-                "route53:GetHostedZone",
-                "route53:ListHostedZones",
-                "route53domains:ListDomains",
-                "route53domains:ListOperations",
-                "route53domains:ListTagsForDomain",
-                "route53resolver:AssociateResolverEndpointIpAddress",
-                "route53resolver:AssociateResolverRule",
-                "route53resolver:CreateResolverEndpoint",
-                "route53resolver:CreateResolverRule",
-                "route53resolver:DeleteResolverEndpoint",
-                "route53resolver:DeleteResolverRule",
-                "route53resolver:DisassociateResolverEndpointIpAddress",
-                "route53resolver:DisassociateResolverRule",
-                "route53resolver:GetResolverEndpoint",
-                "route53resolver:GetResolverRule",
-                "route53resolver:ListResolverEndpointIpAddresses",
-                "route53resolver:ListResolverEndpoints",
-                "route53resolver:ListResolverRuleAssociations",
-                "route53resolver:ListResolverRules",
-                "route53resolver:ListTagsForResource",
-                "route53resolver:UpdateResolverEndpoint",
-                "route53resolver:UpdateResolverRule",
-                "s3:AbortMultipartUpload",
+                "rds:CreateDBInstance",
+                "rds:DeleteDBInstance",
+                "rds:DescribeDBInstances",
+                "rds:ModifyDBInstance",
                 "s3:CreateBucket",
                 "s3:DeleteBucket",
                 "s3:DeleteObject",
-                "s3:GetAccountPublicAccessBlock",
                 "s3:GetBucketAcl",
-                "s3:GetBucketOwnershipControls",
                 "s3:GetBucketPolicy",
-                "s3:GetBucketPolicyStatus",
                 "s3:GetBucketPublicAccessBlock",
                 "s3:GetObject",
-                "s3:GetObjectVersion",
-                "s3:GetBucketVersioning",
-                "s3:ListAccessPoints",
-                "s3:ListAccessPointsForObjectLambda",
                 "s3:ListAllMyBuckets",
                 "s3:ListBucket",
-                "s3:ListBucketMultipartUploads",
-                "s3:ListBucketVersions",
-                "s3:ListJobs",
-                "s3:ListMultipartUploadParts",
-                "s3:ListMultiRegionAccessPoints",
-                "s3:ListStorageLensConfigurations",
-                "s3:PutAccountPublicAccessBlock",
-                "s3:PutBucketAcl",
                 "s3:PutBucketPolicy",
                 "s3:PutBucketPublicAccessBlock",
+                "s3:PutBucketTagging",
+                "s3:PutLifecycleConfiguration",
                 "s3:PutObject",
-                "secretsmanager:CreateSecret",
-                "secretsmanager:DeleteSecret",
-                "secretsmanager:DescribeSecret",
-                "secretsmanager:GetSecretValue",
-                "secretsmanager:ListSecrets",
-                "secretsmanager:ListSecretVersionIds",
-                "secretsmanager:PutResourcePolicy",
-                "secretsmanager:TagResource",
-                "secretsmanager:UpdateSecret",
+                "sns:ConfirmSubscription",
+                "sns:CreateTopic",
+                "sns:DeleteTopic",
+                "sns:GetTopicAttributes",
                 "sns:ListTopics",
-                "ssm:DescribeInstanceProperties",
-                "ssm:DescribeSessions",
-                "ssm:GetConnectionStatus",
-                "ssm:GetParameters",
-                "ssm:ListAssociations",
-                "ssm:ResumeSession",
-                "ssm:StartSession",
-                "ssm:TerminateSession"
+                "sns:Publish",
+                "sns:SetTopicAttributes",
+                "sns:Subscribe",
+                "sns:Unsubscribe"
             ],
             "Resource": "*"
         }
@@ -216,27 +116,25 @@ Gắn IAM permission policy sau vào tài khoản aws user của bạn để tri
 
 ```
 
-#### Khởi tạo tài nguyên bằng CloudFormation
+#### Khởi tạo hạ tầng nền tảng trên giao diện quản trị AWS
 
-Trong lab này, chúng ta sẽ dùng N.Virginia region (us-east-1).
+Trong giai đoạn phát triển và kiểm thử hiện tại, toàn bộ tài nguyên nền tảng của hệ thống được khởi tạo thủ công trực tiếp trên giao diện quản trị **AWS Management Console** tại vùng dịch vụ **Bắc Virginia (`us-east-1`)** nhằm thuận tiện cho việc theo dõi, tinh chỉnh cấu hình và gỡ lỗi từng thành phần.
 
-Để chuẩn bị cho môi trường làm workshop, chúng ta deploy CloudFormation template sau (click link): [PrivateLinkWorkshop ](https://us-east-1.console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/quickcreate?templateURL=https://s3.us-east-1.amazonaws.com/reinvent-endpoints-builders-session/Nested.yaml&stackName=PLCloudSetup). Để nguyên các lựa chọn mặc định.
+Thực hiện khởi tạo lần lượt 3 thành phần nền tảng sau:
 
-![create stack](/images/5-Workshop/5.2-Prerequisite/create-stack1.png)
+1. **Tạo kho lưu trữ lịch sử cấu hình (Amazon S3):**
+   + Truy cập dịch vụ **Amazon S3**, chọn **Tạo kho lưu trữ (Create bucket)** với tên `cspm-config-history-<account-id>-us-east-1`.
+   + Giữ nguyên tùy chọn **Chặn toàn bộ truy cập công khai** và cấu hình quy tắc vòng đời tự động xóa các bản ghi cấu hình cũ sau 30 ngày.
 
-+ Lựa chọn 2 mục acknowledgement 
-+ Chọn Create stack
+![Tạo kho lưu trữ S3 trên giao diện quản trị](S3.png)
 
-![create stack](/images/5-Workshop/5.2-Prerequisite/create-stack2.png)
+2. **Tạo chủ đề thông báo và xác nhận hộp thư nhận cảnh báo (Amazon SNS):**
+   + Truy cập dịch vụ **Amazon SNS**, tạo một chủ đề loại **Tiêu chuẩn (Standard)** đặt tên là `cspm-security-alerts`.
+   + Tạo gói đăng ký mới với giao thức **Email**, nhập địa chỉ Gmail của quản trị viên bảo mật, sau đó mở hộp thư Gmail và nhấn xác nhận đăng ký trong thư gửi từ AWS.
 
-Quá trình triển khai CloudFormation cần khoảng 15 phút để hoàn thành.
+![Tạo chủ đề SNS và xác nhận Gmail](SNStopic.png)
 
-![complete](/images/5-Workshop/5.2-Prerequisite/complete.png)
+3. **Tạo các vai trò phân quyền thực thi (AWS IAM):**
+   + Khởi tạo thủ công 3 vai trò định danh riêng biệt theo nguyên tắc đặc quyền tối thiểu gồm: vai trò cho bộ ghi nhận cấu hình (`CSPM-AWSConfig-Role`), vai trò cho hàm đánh giá quy tắc (`CSPM-RuleEvaluator-Role`) và vai trò cho hàm định dạng cảnh báo (`CSPM-AlertFormatter-Role`).
 
-+ 2 VPCs đã được tạo
-
-![vpcs](/images/5-Workshop/5.2-Prerequisite/vpcs.png)
-
-+ 3 EC2s đã được tạo
-
-![EC2](/images/5-Workshop/5.2-Prerequisite/ec2.png)
+![Khởi tạo các vai trò phân quyền IAM](IAMroles.png)
