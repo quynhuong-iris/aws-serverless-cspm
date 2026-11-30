@@ -35,7 +35,7 @@ The platform leverages **AWS Config** for selective configuration recording and 
 
 ### 3. Solution Architecture
 
-![Event-Driven Serverless CSPM Architecture on AWS](cspm-architecture.png)
+![Event-Driven Serverless CSPM Architecture on AWS](/images/2-Proposal/cspm-architecture.jpg)
 
 The platform implements a **5-layer event-driven serverless architecture** (`AWS Cloud`, `Region us-east-1`, `Monitoring & Logging`, `Security & Identity`, and `FinOps & Cost`) operating across a **9-step end-to-end flow**:
 
