@@ -21,11 +21,6 @@ Accidentally leaving SSH port `22` open to `0.0.0.0/0` after quick debugging or 
 
 ---
 
-### Architecture & Screenshots
-
-![Event-driven Serverless CSPM to Slack workflow](cspm-slack-architecture.png)
-*(Replace `cspm-slack-architecture.png` with your actual architecture diagram or Slack alert screenshot filename)*
-
 ---
 
 ### Post Link
@@ -55,7 +50,7 @@ Accidentally leaving SSH port `22` open to `0.0.0.0/0` after quick debugging or 
 
 ### Architecture & Screenshots
 
-![Event-driven Serverless CSPM to Slack workflow](Blog_2.png)
+![Event-driven Serverless CSPM to Slack workflow](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/Blog_2.png)
 
 ---
 
