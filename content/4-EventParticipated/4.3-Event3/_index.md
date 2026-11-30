@@ -87,8 +87,8 @@ Attending **“Cloud Mastery”** on Saturday, **November 14, 2026**, at **Floor
 
 #### Event Photos
 
-![Check-in at Cloud Mastery](event3_1.jpg)
+![Check-in at Cloud Mastery](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event3_1.jpg)
 
-![AWS infrastructure knowledge-sharing session at Cloud Mastery](event3_2.jpg)
+![AWS infrastructure knowledge-sharing session at Cloud Mastery](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event3_2.jpg)
 
 > Overall, **“Cloud Mastery”** gave me a clearer, more practical grasp of AWS infrastructure architecture while strengthening the foundational mindset I need to grow in cloud security.
