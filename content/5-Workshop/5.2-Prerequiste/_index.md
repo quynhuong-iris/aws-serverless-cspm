@@ -232,7 +232,7 @@ Provision the following three core components sequentially:
    + Open the **Amazon SNS** service and create a **Standard** topic named `cspm-security-alerts`.
    + Create a new subscription with the **Email** protocol, enter the Security Admin's Gmail address, then open Gmail and click **Confirm subscription** in the confirmation email from AWS.
 
-![Create SNS topic and confirm Gmail subscription]((https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.2-Prerequisite/SNStopic.png))
+![Create SNS topic and confirm Gmail subscription](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.2-Prerequisite/SNStopic.png))
 
 3. **Create Execution IAM Roles (AWS IAM):**
    + Manually create three dedicated IAM roles following the principle of least privilege: a role for the configuration recorder (`CSPM-AWSConfig-Role`), a role for the rule evaluation function (`CSPM-RuleEvaluator-Role`), and a role for the alert formatting function (`CSPM-AlertFormatter-Role`).
