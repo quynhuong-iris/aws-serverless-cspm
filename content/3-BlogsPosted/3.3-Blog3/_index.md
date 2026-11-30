@@ -20,4 +20,4 @@ Key points to know:
 With a one-time setup taking roughly 15–30 minutes, teams can enforce a reliable "automated backup, automated cleanup" workflow that keeps monthly AWS storage costs predictable.
 
 - **Original Post:** [AWS Study Group - Tối ưu chi phí AWS: Đừng để EBS Snapshot "đốt tiền" âm thầm](https://www.facebook.com/photo/?fbid=2585541341942536&set=gm.2354693815295577&idorvanity=660548818043427)
-- **Screenshot:** (https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/Blog_3.png)
+- **Screenshot:** ![AWS Cost Optimization - EBS Snapshot DLM](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/Blog_3.png)
