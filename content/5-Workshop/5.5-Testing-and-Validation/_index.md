@@ -25,25 +25,25 @@ In the **N. Virginia (`us-east-1`)** region, create four test resources sequenti
    + Open the **Amazon EC2** service → choose **Launch instance**.
    + Set the name to **`demo-cspm-ec2`**, select a Free tier eligible option, omit required governance tags, and click **Launch instance**.
 
-![Launch demo-cspm-ec2 virtual machine](test1.png)
+![Launch demo-cspm-ec2 virtual machine](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.5-Testing-and-Validation/test1.png)
 
 2. **Create the `database-1-instance-1` database:**
    + Open the **Amazon RDS** service → choose **Create database**.
    + Set the DB instance identifier to **`database-1-instance-1`**, under **Connectivity** select **Public access: Yes**, keep other settings at baseline defaults, and click **Create database**.
 
-![Create database-1-instance-1 with Public access enabled](test2.png)
+![Create database-1-instance-1 with Public access enabled](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.5-Testing-and-Validation/test2.png)
 
 3. **Create the `demo-cspm-s3` storage bucket:**
    + Open the **Amazon S3** service → choose **Create bucket** named **`demo-cspm-s3`**.
    + Uncheck **Block all public access**, acknowledge the public access risk warning, and click **Create bucket**.
 
-![Create demo-cspm-s3 bucket with public access enabled](test3.png)
+![Create demo-cspm-s3 bucket with public access enabled](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.5-Testing-and-Validation/test3.png)
 
 4. **Create the `demo-cspm-ssh-open` Security Group:**
    + Open **Amazon EC2** → **Security Groups** → click **Create security group**.
    + Set the name to **`demo-cspm-ssh-open`**, add an **Inbound rule** allowing **SSH (TCP port 22)** from source **`0.0.0.0/0`**, and click **Create security group**.
 
-![Create demo-cspm-ssh-open Security Group exposing port 22](test4.png)
+![Create demo-cspm-ssh-open Security Group exposing port 22](tehttps://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.5-Testing-and-Validation/test4.png)
 
 ---
 
@@ -55,17 +55,16 @@ After creating the four resources above, wait approximately **3–5 minutes** fo
    + Open the **AWS Config** management console in **`us-east-1`** and choose **Rules** in the left navigation pane.
    + Check each of the four custom rules (`check-ec2-tags`, `check-rds-public`, `check-s3-public`, `check-sg-ports`) sequentially and verify that all four test resources are automatically flagged with the **`NON_COMPLIANT`** status.
 
-![AWS Config flags 4 resources as NON_COMPLIANT](test5.png)
+![AWS Config flags 4 resources as NON_COMPLIANT](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.5-Testing-and-Validation/test5.png)
 
 2. **Verify execution logs in Amazon CloudWatch Logs:**
    + Open the **Amazon CloudWatch** management console → choose **Log groups**.
    + Inspect the log group for **`/aws/lambda/cspm-config-rule-evaluator`** to confirm the function received the configuration event, accurately evaluated the non-compliance logic, and successfully called the evaluation reporting API.
    + Inspect the log group for **`/aws/lambda/cspm-alert-formatter`** to confirm the function was triggered by **Amazon EventBridge**, formatted the alert message, and published the payload to the **`cspm-security-alerts`** SNS topic without errors.
 
-![Successful Lambda execution logs in CloudWatch Logs](test6_evaluator.png)
-
+![Successful Lambda execution logs in CloudWatch Logs](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.5-Testing-and-Validation/test6_evaluator.png)
 3. **Verify alert emails delivered to Gmail:**
    + Open the **Gmail** inbox subscribed to receive notifications from the **`cspm-security-alerts`** topic.
    + Confirm that the system delivered complete, detailed alert emails clearly displaying the violated rule name, resource ID, detection timestamp, and **`NON_COMPLIANT`** status.
 
-![Security alert email automatically sent to Gmail inbox](test6_mail.png)
+![Security alert email automatically sent to Gmail inbox](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.5-Testing-and-Validation/test6_mail.png)
