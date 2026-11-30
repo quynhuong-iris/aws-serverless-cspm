@@ -226,15 +226,15 @@ Provision the following three core components sequentially:
    + Open the **Amazon S3** service and choose **Create bucket** named `cspm-config-history-<account-id>-us-east-1`.
    + Keep **Block all public access** enabled and configure a Lifecycle rule to automatically delete old configuration snapshots after 30 days.
 
-![Create S3 bucket via AWS Management Console]([S3.png](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.2-Prerequisite/S3.png))
+![Create S3 bucket via AWS Management Console](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.2-Prerequisite/S3.png))
 
 2. **Create Alert Topic and Confirm Gmail Subscription (Amazon SNS):**
    + Open the **Amazon SNS** service and create a **Standard** topic named `cspm-security-alerts`.
    + Create a new subscription with the **Email** protocol, enter the Security Admin's Gmail address, then open Gmail and click **Confirm subscription** in the confirmation email from AWS.
 
-![Create SNS topic and confirm Gmail subscription]([SNStopic.png](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.2-Prerequisite/SNStopic.png))
+![Create SNS topic and confirm Gmail subscription]((https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.2-Prerequisite/SNStopic.png))
 
 3. **Create Execution IAM Roles (AWS IAM):**
    + Manually create three dedicated IAM roles following the principle of least privilege: a role for the configuration recorder (`CSPM-AWSConfig-Role`), a role for the rule evaluation function (`CSPM-RuleEvaluator-Role`), and a role for the alert formatting function (`CSPM-AlertFormatter-Role`).
 
-![Create IAM execution roles]([IAMroles.png](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.2-Prerequisite/IAMroles.png))
+![Create IAM execution roles](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.2-Prerequisite/IAMroles.png))
