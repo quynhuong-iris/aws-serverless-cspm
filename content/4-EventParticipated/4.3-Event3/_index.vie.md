@@ -87,8 +87,8 @@ Tham gia buổi **“Cloud Mastery”** vào thứ Bảy ngày **14/11/2026** t�
 
 #### Một số hình ảnh khi tham gia sự kiện
 
-![Check-in tại sự kiện Cloud Mastery](event3_1.jpg)
+![Check-in tại sự kiện Cloud Mastery](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event3_1.jpg)
 
-![Không khí chia sẻ kiến thức hạ tầng AWS tại Cloud Mastery](event3_2.jpg)
+![Không khí chia sẻ kiến thức hạ tầng AWS tại Cloud Mastery](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event3_2.jpg)
 
 > Tổng thể, buổi **“Cloud Mastery”** đã mang lại cho mình cái nhìn hệ thống và thực tế hơn về kiến trúc hạ tầng AWS, đồng thời củng cố thêm nền tảng tư duy để mình tự tin phát triển chuyên sâu theo hướng bảo mật đám mây.
