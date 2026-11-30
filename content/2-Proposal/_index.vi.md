@@ -35,7 +35,7 @@ Hệ thống sử dụng **AWS Config** làm lớp ghi nhận và kiểm toán c
 
 ### 3. Kiến trúc giải pháp
 
-![Kiến trúc hệ thống Event-Driven Serverless CSPM trên AWS](cspm-architecture.jpg)
+![Kiến trúc hệ thống Event-Driven Serverless CSPM trên AWS](https://quynhuong-iris.github.io/aws-serverless-cspm/images/2-Proposal/cspm-architecture.jpg)
 
 Hệ thống áp dụng kiến trúc **Serverless hướng sự kiện 5 phân vùng** (`AWS Cloud`, `Region us-east-1`, `Monitoring & Logging`, `Security & Identity`, `FinOps & Cost`) với luồng dữ liệu khép kín gồm **9 bước**:
 
