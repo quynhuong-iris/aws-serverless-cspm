@@ -99,10 +99,9 @@ Tham gia buổi **Fireside Chat with Dr. Werner** vào ngày 02/10/2026 tại **
 
 #### Một số hình ảnh khi tham gia sự kiện
 
-![Vé tham dự Fireside Chat with Dr. Werner ](event2_1.png)
+![Vé tham dự Fireside Chat with Dr. Werner ](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event2_1.jpg)
 
-![Check-in tại sự kiện Fireside Chat with Dr. Werner](event2_2.jpg)
+![Check-in tại sự kiện Fireside Chat with Dr. Werner](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event2_2.jpg)
 
-![Không khí buổi trò chuyện cùng Tiến sĩ Werner Vogels](event2_3.jpg)
-
+![Không khí buổi trò chuyện cùng Tiến sĩ Werner Vogels](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event2_3.jpg)
 > Tổng thể, buổi trò chuyện cùng Tiến sĩ Werner Vogels không chỉ giúp tôi thấm nhuần triết lý thiết kế hệ thống bền vững và tư duy **Security by Design**, mà còn tiếp thêm nguồn cảm hứng mạnh mẽ để tôi tự tin theo đuổi con đường bảo mật đám mây.
