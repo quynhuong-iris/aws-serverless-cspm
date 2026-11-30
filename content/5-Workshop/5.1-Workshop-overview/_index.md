@@ -18,4 +18,4 @@ In this lab, you will deploy a five-layer serverless architecture operating end-
 + **Recording & Compliance Evaluation Layer** uses **AWS Config** to selectively track critical resource types, archive configuration history snapshots in **Amazon S3**, and invoke a custom Python **Rule Evaluator** Lambda function (checking required EC2 tags, open Security Group ports, public S3 buckets, and publicly accessible RDS instances, with unified `Exempt=true` tag-based bypass support).
 + **Event Routing & Real-Time Alerting Layer** uses **Amazon EventBridge** to filter strictly for `NON_COMPLIANT` state transitions, pass violation details to an **Alert Formatter** Lambda function, and publish human-readable notifications through **Amazon SNS** to Gmail. The entire workflow is backed by centralized execution logging, least-privilege IAM roles, and automated budget alerts.
 
-![Architecture Overview](cspm-architecture.png)
+![Architecture Overview](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.1-Workshop-overview/diagram1.png)
