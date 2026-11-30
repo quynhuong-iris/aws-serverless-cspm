@@ -16,7 +16,7 @@ Trong bước này, bạn sẽ thiết lập bộ ghi nhận của **AWS Config*
 
 1. Mở giao diện quản trị **AWS Config** tại vùng **`us-east-1`**, chọn **Thiết lập (Settings)** ở thanh điều hướng bên trái (hoặc nhấn **Bắt đầu (Get started)** nếu kích hoạt lần đầu):
 
-![Giao diện thiết lập AWS Config](aws_config_settings_edit.png.png)
+![Giao diện thiết lập AWS Config](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.3-Config-and-Managed-Rules/aws_config_settings_edit.png.png)
 
 2. Tại màn hình cấu hình bộ ghi nhận và kênh lưu trữ, thiết lập các thông số sau:
 + **Phương thức ghi nhận (Recording strategy):** Chọn ghi nhận có chọn lọc (**Specific resource types**) cho 4 loại tài nguyên giám sát:
@@ -53,4 +53,4 @@ Sau khi bật bộ ghi nhận, tiến hành thêm 5 quy tắc bảo mật tiêu 
 
 3. Kiểm tra danh sách **Quy tắc (Rules)** và xác nhận cả 5 quy tắc quản lý sẵn đã được kích hoạt thành công:
 
-![Danh sách 5 quy tắc quản lý sẵn đã kích hoạt](aws_config_rules.png)
+![Danh sách 5 quy tắc quản lý sẵn đã kích hoạt](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/5-Workshop/5.3-Config-and-Managed-Rules/aws_config_rules.png)
