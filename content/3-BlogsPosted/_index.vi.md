@@ -13,3 +13,6 @@ Bài viết giới thiệu giải pháp kết nối trực tiếp vào các EC2 
 
 ### [Blog 2 - TỰ DỰNG HỆ THỐNG CSPM SERVERLESS TRÊN AWS CẢNH BÁO VỀ SLACK](3.2-Blog2/)
 Bài viết chia sẻ cách tự xây dựng hệ thống giám sát sai lệch cấu hình hướng sự kiện (Event-Driven Serverless CSPM) bằng CloudTrail, EventBridge và AWS Lambda để phát hiện các thay đổi rủi ro như mở cổng SSH `22`/`3389` ra `0.0.0.0/0`, tắt Block Public Access trên S3 hay bật Public RDS và gửi cảnh báo về Slack chỉ sau 5–15 giây với chi phí tối ưu.
+
+### [Blog 3 - TỐI ƯU CHI PHÍ AWS: TỰ ĐỘNG HÓA VÒNG ĐỜI EBS SNAPSHOT VỚI AWS DLM](3.3-Blog3/)
+Bài viết chia sẻ cách kiểm soát tình trạng phình to chi phí lưu trữ âm thầm từ các bản sao lưu hằng ngày không được dọn dẹp và các bản sao lưu mồ côi (Orphaned Snapshots) bằng dịch vụ miễn phí Amazon Data Lifecycle Manager (DLM). Nội dung hướng dẫn quy trình thiết lập tự động hóa gồm 3 bước: gắn thẻ tài nguyên (ví dụ `Backup: Daily`), cấu hình lịch tạo và quy tắc lưu giữ snapshot (như giữ lại `7` bản gần nhất), và tự động chuyển các bản sao lưu phục vụ kiểm toán (`6`–`12` tháng) sang gói EBS Snapshots Archive sau `30` ngày.
