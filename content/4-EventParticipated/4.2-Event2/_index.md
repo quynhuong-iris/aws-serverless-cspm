@@ -98,10 +98,10 @@ Attending the **Fireside Chat with Dr. Werner** on October 2, 2026, at **Bitexco
 
 #### Event Photos
 
-![Event ticket for Fireside Chat with Dr. Werner](event2_1.png)
+![Event ticket for Fireside Chat with Dr. Werner](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event2_1.jpg)
 
-![Check-in at Fireside Chat with Dr. Werner](event2_2.jpg)
+![Check-in at Fireside Chat with Dr. Werner](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event2_2.jpg)
 
-![Fireside discussion session with Dr. Werner Vogels](event2_3.jpg)
+![Fireside discussion session with Dr. Werner Vogels](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/event2_3.jpg)
 
 > Overall, the Fireside Chat with Dr. Werner Vogels not only deepened my appreciation for resilient system design and **Security by Design**, but also inspired me with greater confidence to pursue a career in cloud security.
