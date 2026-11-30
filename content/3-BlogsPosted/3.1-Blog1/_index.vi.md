@@ -25,7 +25,7 @@ Giải pháp này đặc biệt hữu ích khi đội ngũ kỹ thuật cần tr
 
 ### Hình ảnh minh họa
 
-![Sơ đồ kiến trúc truy cập EC2 Private qua AWS SSM Session Manager](Blog_1.png)
+![Sơ đồ kiến trúc truy cập EC2 Private qua AWS SSM Session Manager](https://github.com/quynhuong-iris/aws-serverless-cspm/blob/main/static/images/Blog_1.png)
 
 ---
 
